@@ -1,0 +1,6 @@
+{
+  "name": "SI - 26",
+  "description": "SI - 26 multi-page web application with navigation across Home, Camera, Documents, Form, Institution, Review, HR, Form List, and Media.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
