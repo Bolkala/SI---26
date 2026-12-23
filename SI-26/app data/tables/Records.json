@@ -1,0 +1,443 @@
+[
+  [
+    "Serial_No",
+    "Status",
+    "Photo",
+    "Docs",
+    "Form_Data",
+    "Red_Flag",
+    "Note"
+  ],
+  [
+    "0008",
+    "Published",
+    "",
+    "",
+    "{\"recordType\":\"fieldRecord\",\"kind\":\"form\",\"id\":\"rec-form-1797960255290\",\"serialNo\":\"0008\",\"title\":\"Rohan Deshmukh\",\"projectName\":\"SI - 26\",\"workName\":\"Admit Card Entry\",\"status\":\"Published\",\"photoUrl\":\"\",\"docsUrl\":\"\",\"videoUrl\":\"\",\"redFlag\":false,\"note\":\"Tagore Memorial Senior School • Jaipur, Rajasthan\",\"formFields\":{\"fullName\":\"Rohan Deshmukh\",\"guardianName\":\"Harish Malhotra\",\"schoolName\":\"Tagore Memorial Senior School\",\"age\":\"20\",\"dob\":\"2006-01-09\",\"gender\":\"Male\",\"category\":\"EWS\",\"state\":\"Rajasthan\",\"city\":\"Jaipur\",\"phone\":\"+91 9895105966\",\"email\":\"rohan.deshmukh97@example.in\",\"address\":\"46, Park Avenue Road, Jaipur, Rajasthan\",\"examCenter\":\"SI - 26 Academic Wing, Malviya Nagar, Jaipur\",\"bloodGroup\":\"B+\",\"currentClass\":\"Diploma\",\"preferredLanguage\":\"Marathi\",\"guardianPhone\":\"+91 9730954166\",\"annualIncome\":\"₹1L – ₹3L\",\"hasInternet\":\"Yes\",\"deviceAvailable\":\"Smartphone\",\"transportMode\":\"Walk\",\"scholarshipStatus\":\"Not Applied\",\"healthIssue\":\"None\",\"careerGoal\":\"Design\",\"surveyRemarks\":\"First generation college applicant.\"},\"createdById\":\"demo-admin\",\"createdByName\":\"Administrator\",\"createdAt\":\"2026-12-22T17:24:15.290Z\",\"updatedAt\":\"2026-12-22T17:24:58.932Z\"}",
+    "",
+    "Tagore Memorial Senior School • Jaipur, Rajasthan"
+  ],
+  [
+    "0005",
+    "Submitted for Review",
+    "",
+    "",
+    "{\"recordType\":\"fieldRecord\",\"kind\":\"form\",\"id\":\"rec-form-1797951827084\",\"serialNo\":\"0005\",\"title\":\"Meera Saxena\",\"projectName\":\"SI - 26\",\"workName\":\"Admit Card Entry\",\"status\":\"Submitted for Review\",\"photoUrl\":\"\",\"docsUrl\":\"\",\"videoUrl\":\"\",\"redFlag\":false,\"note\":\"Delhi Public Academy, Sector 14 • Kolkata, West Bengal\",\"formFields\":{\"fullName\":\"Meera Saxena\",\"guardianName\":\"Mahesh Kulkarni\",\"schoolName\":\"Delhi Public Academy, Sector 14\",\"age\":\"18\",\"dob\":\"2008-12-01\",\"gender\":\"Female\",\"category\":\"SC\",\"state\":\"West Bengal\",\"city\":\"Kolkata\",\"phone\":\"+91 9829639674\",\"email\":\"meera.saxena11@example.in\",\"address\":\"147, Park Avenue Road, Kolkata, West Bengal\",\"examCenter\":\"SI - 26 Heritage Centre, Salt Lake, Kolkata\",\"bloodGroup\":\"AB-\",\"currentClass\":\"Undergraduate\",\"preferredLanguage\":\"Bengali\",\"guardianPhone\":\"+91 9738318916\",\"annualIncome\":\"₹6L – ₹10L\",\"hasInternet\":\"Yes\",\"deviceAvailable\":\"Tablet\",\"transportMode\":\"Two-Wheeler\",\"scholarshipStatus\":\"Applied\",\"healthIssue\":\"Mild Asthma\",\"careerGoal\":\"Data Science\",\"surveyRemarks\":\"Needs morning exam slot if available.\"},\"createdById\":\"demo-admin\",\"createdByName\":\"Administrator\",\"createdAt\":\"2026-12-22T15:03:47.084Z\",\"updatedAt\":\"2026-12-22T15:03:47.084Z\"}",
+    "",
+    "Delhi Public Academy, Sector 14 • Kolkata, West Bengal"
+  ],
+  [
+    "demo-project-1",
+    "Active",
+    "",
+    "Camera",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-1\",\"title\":\"Field Survey Batch 1\",\"work\":\"Work 1\",\"assignedRole\":\"Camera\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-1\\\",\\\"fullName\\\":\\\"Aarav Sharma\\\",\\\"username\\\":\\\"Aarav Sharma\\\",\\\"employeeId\\\":\\\"SI26-EM-201\\\"},{\\\"id\\\":\\\"demo-user-4\\\",\\\"fullName\\\":\\\"Priya Nair\\\",\\\"username\\\":\\\"Priya Nair\\\",\\\"employeeId\\\":\\\"SI26-EM-204\\\"},{\\\"id\\\":\\\"demo-user-7\\\",\\\"fullName\\\":\\\"Arjun Patel\\\",\\\"username\\\":\\\"Arjun Patel\\\",\\\"employeeId\\\":\\\"SI26-EM-207\\\"}]\",\"status\":\"Active\",\"description\":\"Primary zone verification and upload batch.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-1\",\"createdByName\":\"Rajesh Malhotra\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-20T15:45:07.180Z\",\"updatedAt\":\"2026-12-20T15:45:07.180Z\"}",
+    "",
+    "Field Survey Batch 1 · Work 1 · Rajesh Malhotra"
+  ],
+  [
+    "proj-1797776884963",
+    "Active",
+    "",
+    "Camera",
+    "{\"recordType\":\"project\",\"id\":\"proj-1797776884963\",\"title\":\"Gs1\",\"work\":\"Work 1\",\"assignedRole\":\"Camera\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-4\\\",\\\"fullName\\\":\\\"User 4\\\",\\\"username\\\":\\\"user 4\\\",\\\"employeeId\\\":\\\"SI-0005\\\"},{\\\"id\\\":\\\"demo-user-5\\\",\\\"fullName\\\":\\\"User 5\\\",\\\"username\\\":\\\"user 5\\\",\\\"employeeId\\\":\\\"SI-0006\\\"}]\",\"status\":\"Active\",\"description\":\"\",\"imageUrl\":\"\",\"createdById\":\"demo-admin\",\"createdByName\":\"Administrator\",\"createdByRole\":\"admin\",\"createdAt\":\"2026-12-20T14:28:04.963Z\",\"updatedAt\":\"2026-12-20T14:28:04.963Z\"}",
+    "",
+    "Gs1 · Work 1 · Administrator"
+  ],
+  [
+    "proj-1797775987159",
+    "Active",
+    "",
+    "Institution",
+    "{\"recordType\":\"project\",\"id\":\"proj-1797775987159\",\"title\":\"Gs1\",\"work\":\"Work 3\",\"assignedRole\":\"Institution\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-2\\\",\\\"fullName\\\":\\\"User 2\\\",\\\"username\\\":\\\"user 2\\\",\\\"employeeId\\\":\\\"SI-0003\\\"},{\\\"id\\\":\\\"demo-user-3\\\",\\\"fullName\\\":\\\"User 3\\\",\\\"username\\\":\\\"user 3\\\",\\\"employeeId\\\":\\\"SI-0004\\\"}]\",\"status\":\"Active\",\"description\":\"\",\"imageUrl\":\"\",\"createdById\":\"demo-admin\",\"createdByName\":\"Administrator\",\"createdByRole\":\"admin\",\"createdAt\":\"2026-12-20T14:13:07.159Z\",\"updatedAt\":\"2026-12-20T14:13:07.159Z\"}",
+    "",
+    "Gs1 · Work 3 · Administrator"
+  ],
+  [
+    "demo-project-2",
+    "On Hold",
+    "",
+    "Documents",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-2\",\"title\":\"Coastal Census Drive\",\"work\":\"Work 2\",\"assignedRole\":\"Documents\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-3\\\",\\\"fullName\\\":\\\"Rohan Kulkarni\\\",\\\"username\\\":\\\"Rohan Kulkarni\\\",\\\"employeeId\\\":\\\"SI26-EM-203\\\"},{\\\"id\\\":\\\"demo-user-6\\\",\\\"fullName\\\":\\\"Meera Iyer\\\",\\\"username\\\":\\\"Meera Iyer\\\",\\\"employeeId\\\":\\\"SI26-EM-206\\\"}]\",\"status\":\"On Hold\",\"description\":\"Coordinate with local center supervisor before submission.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-1\",\"createdByName\":\"Rajesh Malhotra\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-19T21:26:47.180Z\",\"updatedAt\":\"2026-12-19T21:26:47.180Z\"}",
+    "",
+    "Coastal Census Drive · Work 2 · Rajesh Malhotra"
+  ],
+  [
+    "demo-project-3",
+    "Active",
+    "",
+    "Form",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-3\",\"title\":\"Metro Campus Audit\",\"work\":\"Work 3\",\"assignedRole\":\"Form\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-5\\\",\\\"fullName\\\":\\\"Vikram Singh\\\",\\\"username\\\":\\\"Vikram Singh\\\",\\\"employeeId\\\":\\\"SI26-EM-205\\\"},{\\\"id\\\":\\\"demo-user-8\\\",\\\"fullName\\\":\\\"Kavya Reddy\\\",\\\"username\\\":\\\"Kavya Reddy\\\",\\\"employeeId\\\":\\\"SI26-EM-208\\\"},{\\\"id\\\":\\\"demo-user-11\\\",\\\"fullName\\\":\\\"Aditya Chatterjee\\\",\\\"username\\\":\\\"Aditya Chatterjee\\\",\\\"employeeId\\\":\\\"SI26-EM-211\\\"},{\\\"id\\\":\\\"demo-user-14\\\",\\\"fullName\\\":\\\"Ishita Banerjee\\\",\\\"username\\\":\\\"Ishita Banerjee\\\",\\\"employeeId\\\":\\\"SI26-EM-214\\\"}]\",\"status\":\"Active\",\"description\":\"Complete scanned records and double-check metadata.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-2\",\"createdByName\":\"Sunita Kapoor\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-19T03:08:27.180Z\",\"updatedAt\":\"2026-12-19T03:08:27.180Z\"}",
+    "",
+    "Metro Campus Audit · Work 3 · Sunita Kapoor"
+  ],
+  [
+    "demo-project-4",
+    "Completed",
+    "",
+    "Institution",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-4\",\"title\":\"Heritage Records Digitization\",\"work\":\"Work 4\",\"assignedRole\":\"Institution\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-7\\\",\\\"fullName\\\":\\\"Arjun Patel\\\",\\\"username\\\":\\\"Arjun Patel\\\",\\\"employeeId\\\":\\\"SI26-EM-207\\\"},{\\\"id\\\":\\\"demo-user-10\\\",\\\"fullName\\\":\\\"Divya Menon\\\",\\\"username\\\":\\\"Divya Menon\\\",\\\"employeeId\\\":\\\"SI26-EM-210\\\"},{\\\"id\\\":\\\"demo-user-13\\\",\\\"fullName\\\":\\\"Karthik Rao\\\",\\\"username\\\":\\\"Karthik Rao\\\",\\\"employeeId\\\":\\\"SI26-EM-213\\\"}]\",\"status\":\"Completed\",\"description\":\"Prioritize pending field forms for weekly review.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-2\",\"createdByName\":\"Sunita Kapoor\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-18T08:50:07.180Z\",\"updatedAt\":\"2026-12-18T08:50:07.180Z\"}",
+    "",
+    "Heritage Records Digitization · Work 4 · Sunita Kapoor"
+  ],
+  [
+    "demo-project-5",
+    "Planned",
+    "",
+    "Review",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-5\",\"title\":\"Rural Health Mapping\",\"work\":\"Work 5\",\"assignedRole\":\"Review\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-9\\\",\\\"fullName\\\":\\\"Siddharth Joshi\\\",\\\"username\\\":\\\"Siddharth Joshi\\\",\\\"employeeId\\\":\\\"SI26-EM-209\\\"},{\\\"id\\\":\\\"demo-user-12\\\",\\\"fullName\\\":\\\"Sneha Deshmukh\\\",\\\"username\\\":\\\"Sneha Deshmukh\\\",\\\"employeeId\\\":\\\"SI26-EM-212\\\"}]\",\"status\":\"Planned\",\"description\":\"Final quality check before archive lock.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-3\",\"createdByName\":\"Manoj Tiwari\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-17T15:45:07.180Z\",\"updatedAt\":\"2026-12-17T15:45:07.180Z\"}",
+    "",
+    "Rural Health Mapping · Work 5 · Manoj Tiwari"
+  ],
+  [
+    "demo-project-6",
+    "Active",
+    "",
+    "Documents",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-6\",\"title\":\"District School Survey\",\"work\":\"Work 1\",\"assignedRole\":\"Documents\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-11\\\",\\\"fullName\\\":\\\"Aditya Chatterjee\\\",\\\"username\\\":\\\"Aditya Chatterjee\\\",\\\"employeeId\\\":\\\"SI26-EM-211\\\"},{\\\"id\\\":\\\"demo-user-14\\\",\\\"fullName\\\":\\\"Ishita Banerjee\\\",\\\"username\\\":\\\"Ishita Banerjee\\\",\\\"employeeId\\\":\\\"SI26-EM-214\\\"},{\\\"id\\\":\\\"demo-user-2\\\",\\\"fullName\\\":\\\"Ananya Verma\\\",\\\"username\\\":\\\"Ananya Verma\\\",\\\"employeeId\\\":\\\"SI26-EM-202\\\"}]\",\"status\":\"Active\",\"description\":\"Capture clear high-resolution photos for each unit.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-3\",\"createdByName\":\"Manoj Tiwari\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-16T21:26:47.180Z\",\"updatedAt\":\"2026-12-16T21:26:47.180Z\"}",
+    "",
+    "District School Survey · Work 1 · Manoj Tiwari"
+  ],
+  [
+    "demo-project-7",
+    "On Hold",
+    "",
+    "Form",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-7\",\"title\":\"Urban Infra Verification\",\"work\":\"Work 2\",\"assignedRole\":\"Form\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-13\\\",\\\"fullName\\\":\\\"Karthik Rao\\\",\\\"username\\\":\\\"Karthik Rao\\\",\\\"employeeId\\\":\\\"SI26-EM-213\\\"},{\\\"id\\\":\\\"demo-user-1\\\",\\\"fullName\\\":\\\"Aarav Sharma\\\",\\\"username\\\":\\\"Aarav Sharma\\\",\\\"employeeId\\\":\\\"SI26-EM-201\\\"},{\\\"id\\\":\\\"demo-user-4\\\",\\\"fullName\\\":\\\"Priya Nair\\\",\\\"username\\\":\\\"Priya Nair\\\",\\\"employeeId\\\":\\\"SI26-EM-204\\\"},{\\\"id\\\":\\\"demo-user-7\\\",\\\"fullName\\\":\\\"Arjun Patel\\\",\\\"username\\\":\\\"Arjun Patel\\\",\\\"employeeId\\\":\\\"SI26-EM-207\\\"}]\",\"status\":\"On Hold\",\"description\":\"Primary zone verification and upload batch.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-4\",\"createdByName\":\"Neha Saxena\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-16T03:08:27.180Z\",\"updatedAt\":\"2026-12-16T03:08:27.180Z\"}",
+    "",
+    "Urban Infra Verification · Work 2 · Neha Saxena"
+  ],
+  [
+    "demo-project-8",
+    "Active",
+    "",
+    "Institution",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-8\",\"title\":\"Regional Archive Review\",\"work\":\"Work 3\",\"assignedRole\":\"Institution\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-15\\\",\\\"fullName\\\":\\\"Nikhil Gupta\\\",\\\"username\\\":\\\"Nikhil Gupta\\\",\\\"employeeId\\\":\\\"SI26-EM-215\\\"},{\\\"id\\\":\\\"demo-user-3\\\",\\\"fullName\\\":\\\"Rohan Kulkarni\\\",\\\"username\\\":\\\"Rohan Kulkarni\\\",\\\"employeeId\\\":\\\"SI26-EM-203\\\"}]\",\"status\":\"Active\",\"description\":\"Coordinate with local center supervisor before submission.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-4\",\"createdByName\":\"Neha Saxena\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-15T08:50:07.180Z\",\"updatedAt\":\"2026-12-15T08:50:07.180Z\"}",
+    "",
+    "Regional Archive Review · Work 3 · Neha Saxena"
+  ],
+  [
+    "demo-project-9",
+    "Completed",
+    "",
+    "Review",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-9\",\"title\":\"Field Survey Batch 1\",\"work\":\"Work 4\",\"assignedRole\":\"Review\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-2\\\",\\\"fullName\\\":\\\"Ananya Verma\\\",\\\"username\\\":\\\"Ananya Verma\\\",\\\"employeeId\\\":\\\"SI26-EM-202\\\"},{\\\"id\\\":\\\"demo-user-5\\\",\\\"fullName\\\":\\\"Vikram Singh\\\",\\\"username\\\":\\\"Vikram Singh\\\",\\\"employeeId\\\":\\\"SI26-EM-205\\\"},{\\\"id\\\":\\\"demo-user-8\\\",\\\"fullName\\\":\\\"Kavya Reddy\\\",\\\"username\\\":\\\"Kavya Reddy\\\",\\\"employeeId\\\":\\\"SI26-EM-208\\\"}]\",\"status\":\"Completed\",\"description\":\"Complete scanned records and double-check metadata.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-1\",\"createdByName\":\"Rajesh Malhotra\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-14T15:45:07.180Z\",\"updatedAt\":\"2026-12-14T15:45:07.180Z\"}",
+    "",
+    "Field Survey Batch 1 · Work 4 · Rajesh Malhotra"
+  ],
+  [
+    "demo-project-10",
+    "Planned",
+    "",
+    "Camera",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-10\",\"title\":\"Coastal Census Drive\",\"work\":\"Work 5\",\"assignedRole\":\"Camera\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-4\\\",\\\"fullName\\\":\\\"Priya Nair\\\",\\\"username\\\":\\\"Priya Nair\\\",\\\"employeeId\\\":\\\"SI26-EM-204\\\"},{\\\"id\\\":\\\"demo-user-7\\\",\\\"fullName\\\":\\\"Arjun Patel\\\",\\\"username\\\":\\\"Arjun Patel\\\",\\\"employeeId\\\":\\\"SI26-EM-207\\\"}]\",\"status\":\"Planned\",\"description\":\"Prioritize pending field forms for weekly review.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-1\",\"createdByName\":\"Rajesh Malhotra\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-13T21:26:47.180Z\",\"updatedAt\":\"2026-12-13T21:26:47.180Z\"}",
+    "",
+    "Coastal Census Drive · Work 5 · Rajesh Malhotra"
+  ],
+  [
+    "demo-project-11",
+    "Active",
+    "",
+    "Form",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-11\",\"title\":\"Metro Campus Audit\",\"work\":\"Work 1\",\"assignedRole\":\"Form\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-6\\\",\\\"fullName\\\":\\\"Meera Iyer\\\",\\\"username\\\":\\\"Meera Iyer\\\",\\\"employeeId\\\":\\\"SI26-EM-206\\\"},{\\\"id\\\":\\\"demo-user-9\\\",\\\"fullName\\\":\\\"Siddharth Joshi\\\",\\\"username\\\":\\\"Siddharth Joshi\\\",\\\"employeeId\\\":\\\"SI26-EM-209\\\"},{\\\"id\\\":\\\"demo-user-12\\\",\\\"fullName\\\":\\\"Sneha Deshmukh\\\",\\\"username\\\":\\\"Sneha Deshmukh\\\",\\\"employeeId\\\":\\\"SI26-EM-212\\\"}]\",\"status\":\"Active\",\"description\":\"Final quality check before archive lock.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-2\",\"createdByName\":\"Sunita Kapoor\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-13T03:08:27.180Z\",\"updatedAt\":\"2026-12-13T03:08:27.180Z\"}",
+    "",
+    "Metro Campus Audit · Work 1 · Sunita Kapoor"
+  ],
+  [
+    "demo-project-12",
+    "On Hold",
+    "",
+    "Institution",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-12\",\"title\":\"Heritage Records Digitization\",\"work\":\"Work 2\",\"assignedRole\":\"Institution\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-8\\\",\\\"fullName\\\":\\\"Kavya Reddy\\\",\\\"username\\\":\\\"Kavya Reddy\\\",\\\"employeeId\\\":\\\"SI26-EM-208\\\"},{\\\"id\\\":\\\"demo-user-11\\\",\\\"fullName\\\":\\\"Aditya Chatterjee\\\",\\\"username\\\":\\\"Aditya Chatterjee\\\",\\\"employeeId\\\":\\\"SI26-EM-211\\\"}]\",\"status\":\"On Hold\",\"description\":\"Capture clear high-resolution photos for each unit.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-2\",\"createdByName\":\"Sunita Kapoor\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-12T08:50:07.180Z\",\"updatedAt\":\"2026-12-12T08:50:07.180Z\"}",
+    "",
+    "Heritage Records Digitization · Work 2 · Sunita Kapoor"
+  ],
+  [
+    "demo-project-13",
+    "Active",
+    "",
+    "Review",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-13\",\"title\":\"Rural Health Mapping\",\"work\":\"Work 3\",\"assignedRole\":\"Review\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-10\\\",\\\"fullName\\\":\\\"Divya Menon\\\",\\\"username\\\":\\\"Divya Menon\\\",\\\"employeeId\\\":\\\"SI26-EM-210\\\"},{\\\"id\\\":\\\"demo-user-13\\\",\\\"fullName\\\":\\\"Karthik Rao\\\",\\\"username\\\":\\\"Karthik Rao\\\",\\\"employeeId\\\":\\\"SI26-EM-213\\\"},{\\\"id\\\":\\\"demo-user-1\\\",\\\"fullName\\\":\\\"Aarav Sharma\\\",\\\"username\\\":\\\"Aarav Sharma\\\",\\\"employeeId\\\":\\\"SI26-EM-201\\\"},{\\\"id\\\":\\\"demo-user-4\\\",\\\"fullName\\\":\\\"Priya Nair\\\",\\\"username\\\":\\\"Priya Nair\\\",\\\"employeeId\\\":\\\"SI26-EM-204\\\"}]\",\"status\":\"Active\",\"description\":\"Primary zone verification and upload batch.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-3\",\"createdByName\":\"Manoj Tiwari\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-11T15:45:07.180Z\",\"updatedAt\":\"2026-12-11T15:45:07.180Z\"}",
+    "",
+    "Rural Health Mapping · Work 3 · Manoj Tiwari"
+  ],
+  [
+    "demo-project-14",
+    "Completed",
+    "",
+    "Camera",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-14\",\"title\":\"District School Survey\",\"work\":\"Work 4\",\"assignedRole\":\"Camera\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-12\\\",\\\"fullName\\\":\\\"Sneha Deshmukh\\\",\\\"username\\\":\\\"Sneha Deshmukh\\\",\\\"employeeId\\\":\\\"SI26-EM-212\\\"},{\\\"id\\\":\\\"demo-user-15\\\",\\\"fullName\\\":\\\"Nikhil Gupta\\\",\\\"username\\\":\\\"Nikhil Gupta\\\",\\\"employeeId\\\":\\\"SI26-EM-215\\\"},{\\\"id\\\":\\\"demo-user-3\\\",\\\"fullName\\\":\\\"Rohan Kulkarni\\\",\\\"username\\\":\\\"Rohan Kulkarni\\\",\\\"employeeId\\\":\\\"SI26-EM-203\\\"}]\",\"status\":\"Completed\",\"description\":\"Coordinate with local center supervisor before submission.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-3\",\"createdByName\":\"Manoj Tiwari\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-10T21:26:47.180Z\",\"updatedAt\":\"2026-12-10T21:26:47.180Z\"}",
+    "",
+    "District School Survey · Work 4 · Manoj Tiwari"
+  ],
+  [
+    "demo-project-15",
+    "Planned",
+    "",
+    "Documents",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-15\",\"title\":\"Urban Infra Verification\",\"work\":\"Work 5\",\"assignedRole\":\"Documents\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-14\\\",\\\"fullName\\\":\\\"Ishita Banerjee\\\",\\\"username\\\":\\\"Ishita Banerjee\\\",\\\"employeeId\\\":\\\"SI26-EM-214\\\"},{\\\"id\\\":\\\"demo-user-2\\\",\\\"fullName\\\":\\\"Ananya Verma\\\",\\\"username\\\":\\\"Ananya Verma\\\",\\\"employeeId\\\":\\\"SI26-EM-202\\\"}]\",\"status\":\"Planned\",\"description\":\"Complete scanned records and double-check metadata.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-4\",\"createdByName\":\"Neha Saxena\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-10T03:08:27.180Z\",\"updatedAt\":\"2026-12-10T03:08:27.180Z\"}",
+    "",
+    "Urban Infra Verification · Work 5 · Neha Saxena"
+  ],
+  [
+    "demo-project-16",
+    "Active",
+    "",
+    "Institution",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-16\",\"title\":\"Regional Archive Review\",\"work\":\"Work 1\",\"assignedRole\":\"Institution\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-1\\\",\\\"fullName\\\":\\\"Aarav Sharma\\\",\\\"username\\\":\\\"Aarav Sharma\\\",\\\"employeeId\\\":\\\"SI26-EM-201\\\"},{\\\"id\\\":\\\"demo-user-4\\\",\\\"fullName\\\":\\\"Priya Nair\\\",\\\"username\\\":\\\"Priya Nair\\\",\\\"employeeId\\\":\\\"SI26-EM-204\\\"},{\\\"id\\\":\\\"demo-user-7\\\",\\\"fullName\\\":\\\"Arjun Patel\\\",\\\"username\\\":\\\"Arjun Patel\\\",\\\"employeeId\\\":\\\"SI26-EM-207\\\"}]\",\"status\":\"Active\",\"description\":\"Prioritize pending field forms for weekly review.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-4\",\"createdByName\":\"Neha Saxena\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-09T08:50:07.180Z\",\"updatedAt\":\"2026-12-09T08:50:07.180Z\"}",
+    "",
+    "Regional Archive Review · Work 1 · Neha Saxena"
+  ],
+  [
+    "demo-project-17",
+    "On Hold",
+    "",
+    "Review",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-17\",\"title\":\"Field Survey Batch 1\",\"work\":\"Work 2\",\"assignedRole\":\"Review\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-3\\\",\\\"fullName\\\":\\\"Rohan Kulkarni\\\",\\\"username\\\":\\\"Rohan Kulkarni\\\",\\\"employeeId\\\":\\\"SI26-EM-203\\\"},{\\\"id\\\":\\\"demo-user-6\\\",\\\"fullName\\\":\\\"Meera Iyer\\\",\\\"username\\\":\\\"Meera Iyer\\\",\\\"employeeId\\\":\\\"SI26-EM-206\\\"},{\\\"id\\\":\\\"demo-user-9\\\",\\\"fullName\\\":\\\"Siddharth Joshi\\\",\\\"username\\\":\\\"Siddharth Joshi\\\",\\\"employeeId\\\":\\\"SI26-EM-209\\\"},{\\\"id\\\":\\\"demo-user-12\\\",\\\"fullName\\\":\\\"Sneha Deshmukh\\\",\\\"username\\\":\\\"Sneha Deshmukh\\\",\\\"employeeId\\\":\\\"SI26-EM-212\\\"}]\",\"status\":\"On Hold\",\"description\":\"Final quality check before archive lock.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-1\",\"createdByName\":\"Rajesh Malhotra\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-08T15:45:07.180Z\",\"updatedAt\":\"2026-12-08T15:45:07.180Z\"}",
+    "",
+    "Field Survey Batch 1 · Work 2 · Rajesh Malhotra"
+  ],
+  [
+    "demo-project-18",
+    "Active",
+    "",
+    "Camera",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-18\",\"title\":\"Coastal Census Drive\",\"work\":\"Work 3\",\"assignedRole\":\"Camera\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-5\\\",\\\"fullName\\\":\\\"Vikram Singh\\\",\\\"username\\\":\\\"Vikram Singh\\\",\\\"employeeId\\\":\\\"SI26-EM-205\\\"},{\\\"id\\\":\\\"demo-user-8\\\",\\\"fullName\\\":\\\"Kavya Reddy\\\",\\\"username\\\":\\\"Kavya Reddy\\\",\\\"employeeId\\\":\\\"SI26-EM-208\\\"}]\",\"status\":\"Active\",\"description\":\"Capture clear high-resolution photos for each unit.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-1\",\"createdByName\":\"Rajesh Malhotra\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-07T21:26:47.180Z\",\"updatedAt\":\"2026-12-07T21:26:47.180Z\"}",
+    "",
+    "Coastal Census Drive · Work 3 · Rajesh Malhotra"
+  ],
+  [
+    "demo-project-19",
+    "Completed",
+    "",
+    "Documents",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-19\",\"title\":\"Metro Campus Audit\",\"work\":\"Work 4\",\"assignedRole\":\"Documents\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-7\\\",\\\"fullName\\\":\\\"Arjun Patel\\\",\\\"username\\\":\\\"Arjun Patel\\\",\\\"employeeId\\\":\\\"SI26-EM-207\\\"},{\\\"id\\\":\\\"demo-user-10\\\",\\\"fullName\\\":\\\"Divya Menon\\\",\\\"username\\\":\\\"Divya Menon\\\",\\\"employeeId\\\":\\\"SI26-EM-210\\\"},{\\\"id\\\":\\\"demo-user-13\\\",\\\"fullName\\\":\\\"Karthik Rao\\\",\\\"username\\\":\\\"Karthik Rao\\\",\\\"employeeId\\\":\\\"SI26-EM-213\\\"}]\",\"status\":\"Completed\",\"description\":\"Primary zone verification and upload batch.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-2\",\"createdByName\":\"Sunita Kapoor\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-07T03:08:27.180Z\",\"updatedAt\":\"2026-12-07T03:08:27.180Z\"}",
+    "",
+    "Metro Campus Audit · Work 4 · Sunita Kapoor"
+  ],
+  [
+    "demo-project-20",
+    "Planned",
+    "",
+    "Form",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-20\",\"title\":\"Heritage Records Digitization\",\"work\":\"Work 5\",\"assignedRole\":\"Form\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-9\\\",\\\"fullName\\\":\\\"Siddharth Joshi\\\",\\\"username\\\":\\\"Siddharth Joshi\\\",\\\"employeeId\\\":\\\"SI26-EM-209\\\"},{\\\"id\\\":\\\"demo-user-12\\\",\\\"fullName\\\":\\\"Sneha Deshmukh\\\",\\\"username\\\":\\\"Sneha Deshmukh\\\",\\\"employeeId\\\":\\\"SI26-EM-212\\\"}]\",\"status\":\"Planned\",\"description\":\"Coordinate with local center supervisor before submission.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-2\",\"createdByName\":\"Sunita Kapoor\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-06T08:50:07.180Z\",\"updatedAt\":\"2026-12-06T08:50:07.180Z\"}",
+    "",
+    "Heritage Records Digitization · Work 5 · Sunita Kapoor"
+  ],
+  [
+    "demo-project-21",
+    "Active",
+    "",
+    "Review",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-21\",\"title\":\"Rural Health Mapping\",\"work\":\"Work 1\",\"assignedRole\":\"Review\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-11\\\",\\\"fullName\\\":\\\"Aditya Chatterjee\\\",\\\"username\\\":\\\"Aditya Chatterjee\\\",\\\"employeeId\\\":\\\"SI26-EM-211\\\"},{\\\"id\\\":\\\"demo-user-14\\\",\\\"fullName\\\":\\\"Ishita Banerjee\\\",\\\"username\\\":\\\"Ishita Banerjee\\\",\\\"employeeId\\\":\\\"SI26-EM-214\\\"},{\\\"id\\\":\\\"demo-user-2\\\",\\\"fullName\\\":\\\"Ananya Verma\\\",\\\"username\\\":\\\"Ananya Verma\\\",\\\"employeeId\\\":\\\"SI26-EM-202\\\"}]\",\"status\":\"Active\",\"description\":\"Complete scanned records and double-check metadata.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-3\",\"createdByName\":\"Manoj Tiwari\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-05T15:45:07.180Z\",\"updatedAt\":\"2026-12-05T15:45:07.180Z\"}",
+    "",
+    "Rural Health Mapping · Work 1 · Manoj Tiwari"
+  ],
+  [
+    "demo-project-22",
+    "On Hold",
+    "",
+    "Camera",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-22\",\"title\":\"District School Survey\",\"work\":\"Work 2\",\"assignedRole\":\"Camera\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-13\\\",\\\"fullName\\\":\\\"Karthik Rao\\\",\\\"username\\\":\\\"Karthik Rao\\\",\\\"employeeId\\\":\\\"SI26-EM-213\\\"},{\\\"id\\\":\\\"demo-user-1\\\",\\\"fullName\\\":\\\"Aarav Sharma\\\",\\\"username\\\":\\\"Aarav Sharma\\\",\\\"employeeId\\\":\\\"SI26-EM-201\\\"}]\",\"status\":\"On Hold\",\"description\":\"Prioritize pending field forms for weekly review.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-3\",\"createdByName\":\"Manoj Tiwari\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-04T21:26:47.180Z\",\"updatedAt\":\"2026-12-04T21:26:47.180Z\"}",
+    "",
+    "District School Survey · Work 2 · Manoj Tiwari"
+  ],
+  [
+    "demo-project-23",
+    "Active",
+    "",
+    "Documents",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-23\",\"title\":\"Urban Infra Verification\",\"work\":\"Work 3\",\"assignedRole\":\"Documents\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-15\\\",\\\"fullName\\\":\\\"Nikhil Gupta\\\",\\\"username\\\":\\\"Nikhil Gupta\\\",\\\"employeeId\\\":\\\"SI26-EM-215\\\"},{\\\"id\\\":\\\"demo-user-3\\\",\\\"fullName\\\":\\\"Rohan Kulkarni\\\",\\\"username\\\":\\\"Rohan Kulkarni\\\",\\\"employeeId\\\":\\\"SI26-EM-203\\\"},{\\\"id\\\":\\\"demo-user-6\\\",\\\"fullName\\\":\\\"Meera Iyer\\\",\\\"username\\\":\\\"Meera Iyer\\\",\\\"employeeId\\\":\\\"SI26-EM-206\\\"},{\\\"id\\\":\\\"demo-user-9\\\",\\\"fullName\\\":\\\"Siddharth Joshi\\\",\\\"username\\\":\\\"Siddharth Joshi\\\",\\\"employeeId\\\":\\\"SI26-EM-209\\\"}]\",\"status\":\"Active\",\"description\":\"Final quality check before archive lock.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-4\",\"createdByName\":\"Neha Saxena\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-04T03:08:27.180Z\",\"updatedAt\":\"2026-12-04T03:08:27.180Z\"}",
+    "",
+    "Urban Infra Verification · Work 3 · Neha Saxena"
+  ],
+  [
+    "demo-project-24",
+    "Completed",
+    "",
+    "Form",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-24\",\"title\":\"Regional Archive Review\",\"work\":\"Work 4\",\"assignedRole\":\"Form\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-2\\\",\\\"fullName\\\":\\\"Ananya Verma\\\",\\\"username\\\":\\\"Ananya Verma\\\",\\\"employeeId\\\":\\\"SI26-EM-202\\\"},{\\\"id\\\":\\\"demo-user-5\\\",\\\"fullName\\\":\\\"Vikram Singh\\\",\\\"username\\\":\\\"Vikram Singh\\\",\\\"employeeId\\\":\\\"SI26-EM-205\\\"},{\\\"id\\\":\\\"demo-user-8\\\",\\\"fullName\\\":\\\"Kavya Reddy\\\",\\\"username\\\":\\\"Kavya Reddy\\\",\\\"employeeId\\\":\\\"SI26-EM-208\\\"}]\",\"status\":\"Completed\",\"description\":\"Capture clear high-resolution photos for each unit.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-4\",\"createdByName\":\"Neha Saxena\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-03T08:50:07.180Z\",\"updatedAt\":\"2026-12-03T08:50:07.180Z\"}",
+    "",
+    "Regional Archive Review · Work 4 · Neha Saxena"
+  ],
+  [
+    "demo-project-25",
+    "Planned",
+    "",
+    "Institution",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-25\",\"title\":\"Field Survey Batch 1\",\"work\":\"Work 5\",\"assignedRole\":\"Institution\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-4\\\",\\\"fullName\\\":\\\"Priya Nair\\\",\\\"username\\\":\\\"Priya Nair\\\",\\\"employeeId\\\":\\\"SI26-EM-204\\\"},{\\\"id\\\":\\\"demo-user-7\\\",\\\"fullName\\\":\\\"Arjun Patel\\\",\\\"username\\\":\\\"Arjun Patel\\\",\\\"employeeId\\\":\\\"SI26-EM-207\\\"}]\",\"status\":\"Planned\",\"description\":\"Primary zone verification and upload batch.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-1\",\"createdByName\":\"Rajesh Malhotra\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-02T15:45:07.180Z\",\"updatedAt\":\"2026-12-02T15:45:07.180Z\"}",
+    "",
+    "Field Survey Batch 1 · Work 5 · Rajesh Malhotra"
+  ],
+  [
+    "demo-project-26",
+    "Active",
+    "",
+    "Camera",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-26\",\"title\":\"Coastal Census Drive\",\"work\":\"Work 1\",\"assignedRole\":\"Camera\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-6\\\",\\\"fullName\\\":\\\"Meera Iyer\\\",\\\"username\\\":\\\"Meera Iyer\\\",\\\"employeeId\\\":\\\"SI26-EM-206\\\"},{\\\"id\\\":\\\"demo-user-9\\\",\\\"fullName\\\":\\\"Siddharth Joshi\\\",\\\"username\\\":\\\"Siddharth Joshi\\\",\\\"employeeId\\\":\\\"SI26-EM-209\\\"},{\\\"id\\\":\\\"demo-user-12\\\",\\\"fullName\\\":\\\"Sneha Deshmukh\\\",\\\"username\\\":\\\"Sneha Deshmukh\\\",\\\"employeeId\\\":\\\"SI26-EM-212\\\"}]\",\"status\":\"Active\",\"description\":\"Coordinate with local center supervisor before submission.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-1\",\"createdByName\":\"Rajesh Malhotra\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-01T21:26:47.180Z\",\"updatedAt\":\"2026-12-01T21:26:47.180Z\"}",
+    "",
+    "Coastal Census Drive · Work 1 · Rajesh Malhotra"
+  ],
+  [
+    "demo-project-27",
+    "On Hold",
+    "",
+    "Documents",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-27\",\"title\":\"Metro Campus Audit\",\"work\":\"Work 2\",\"assignedRole\":\"Documents\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-8\\\",\\\"fullName\\\":\\\"Kavya Reddy\\\",\\\"username\\\":\\\"Kavya Reddy\\\",\\\"employeeId\\\":\\\"SI26-EM-208\\\"},{\\\"id\\\":\\\"demo-user-11\\\",\\\"fullName\\\":\\\"Aditya Chatterjee\\\",\\\"username\\\":\\\"Aditya Chatterjee\\\",\\\"employeeId\\\":\\\"SI26-EM-211\\\"},{\\\"id\\\":\\\"demo-user-14\\\",\\\"fullName\\\":\\\"Ishita Banerjee\\\",\\\"username\\\":\\\"Ishita Banerjee\\\",\\\"employeeId\\\":\\\"SI26-EM-214\\\"},{\\\"id\\\":\\\"demo-user-2\\\",\\\"fullName\\\":\\\"Ananya Verma\\\",\\\"username\\\":\\\"Ananya Verma\\\",\\\"employeeId\\\":\\\"SI26-EM-202\\\"}]\",\"status\":\"On Hold\",\"description\":\"Complete scanned records and double-check metadata.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-2\",\"createdByName\":\"Sunita Kapoor\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-01T03:08:27.180Z\",\"updatedAt\":\"2026-12-01T03:08:27.180Z\"}",
+    "",
+    "Metro Campus Audit · Work 2 · Sunita Kapoor"
+  ],
+  [
+    "demo-project-28",
+    "Active",
+    "",
+    "Form",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-28\",\"title\":\"Heritage Records Digitization\",\"work\":\"Work 3\",\"assignedRole\":\"Form\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-10\\\",\\\"fullName\\\":\\\"Divya Menon\\\",\\\"username\\\":\\\"Divya Menon\\\",\\\"employeeId\\\":\\\"SI26-EM-210\\\"},{\\\"id\\\":\\\"demo-user-13\\\",\\\"fullName\\\":\\\"Karthik Rao\\\",\\\"username\\\":\\\"Karthik Rao\\\",\\\"employeeId\\\":\\\"SI26-EM-213\\\"}]\",\"status\":\"Active\",\"description\":\"Prioritize pending field forms for weekly review.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-2\",\"createdByName\":\"Sunita Kapoor\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-11-30T08:50:07.180Z\",\"updatedAt\":\"2026-11-30T08:50:07.180Z\"}",
+    "",
+    "Heritage Records Digitization · Work 3 · Sunita Kapoor"
+  ],
+  [
+    "demo-project-29",
+    "Completed",
+    "",
+    "Institution",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-29\",\"title\":\"Rural Health Mapping\",\"work\":\"Work 4\",\"assignedRole\":\"Institution\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-12\\\",\\\"fullName\\\":\\\"Sneha Deshmukh\\\",\\\"username\\\":\\\"Sneha Deshmukh\\\",\\\"employeeId\\\":\\\"SI26-EM-212\\\"},{\\\"id\\\":\\\"demo-user-15\\\",\\\"fullName\\\":\\\"Nikhil Gupta\\\",\\\"username\\\":\\\"Nikhil Gupta\\\",\\\"employeeId\\\":\\\"SI26-EM-215\\\"},{\\\"id\\\":\\\"demo-user-3\\\",\\\"fullName\\\":\\\"Rohan Kulkarni\\\",\\\"username\\\":\\\"Rohan Kulkarni\\\",\\\"employeeId\\\":\\\"SI26-EM-203\\\"}]\",\"status\":\"Completed\",\"description\":\"Final quality check before archive lock.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-3\",\"createdByName\":\"Manoj Tiwari\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-11-29T15:45:07.180Z\",\"updatedAt\":\"2026-11-29T15:45:07.180Z\"}",
+    "",
+    "Rural Health Mapping · Work 4 · Manoj Tiwari"
+  ],
+  [
+    "demo-project-30",
+    "Planned",
+    "",
+    "Review",
+    "{\"recordType\":\"project\",\"id\":\"demo-project-30\",\"title\":\"District School Survey\",\"work\":\"Work 5\",\"assignedRole\":\"Review\",\"assignedEmployees\":\"[{\\\"id\\\":\\\"demo-user-14\\\",\\\"fullName\\\":\\\"Ishita Banerjee\\\",\\\"username\\\":\\\"Ishita Banerjee\\\",\\\"employeeId\\\":\\\"SI26-EM-214\\\"},{\\\"id\\\":\\\"demo-user-2\\\",\\\"fullName\\\":\\\"Ananya Verma\\\",\\\"username\\\":\\\"Ananya Verma\\\",\\\"employeeId\\\":\\\"SI26-EM-202\\\"}]\",\"status\":\"Planned\",\"description\":\"Capture clear high-resolution photos for each unit.\",\"imageUrl\":\"\",\"createdById\":\"demo-hr-3\",\"createdByName\":\"Manoj Tiwari\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-11-28T21:26:47.180Z\",\"updatedAt\":\"2026-11-28T21:26:47.180Z\"}",
+    "",
+    "District School Survey · Work 5 · Manoj Tiwari"
+  ],
+  [
+    "demo-work-1",
+    "Work",
+    "",
+    "",
+    "{\"recordType\":\"work\",\"id\":\"demo-work-1\",\"name\":\"Work 1\",\"imageUrl\":\"\",\"description\":\"\",\"createdAt\":\"2026-12-20T15:45:07.191Z\"}",
+    "",
+    "Work 1"
+  ],
+  [
+    "demo-work-2",
+    "Work",
+    "",
+    "",
+    "{\"recordType\":\"work\",\"id\":\"demo-work-2\",\"name\":\"Work 2\",\"imageUrl\":\"\",\"description\":\"\",\"createdAt\":\"2026-12-20T15:45:07.191Z\"}",
+    "",
+    "Work 2"
+  ],
+  [
+    "demo-work-3",
+    "Work",
+    "",
+    "",
+    "{\"recordType\":\"work\",\"id\":\"demo-work-3\",\"name\":\"Work 3\",\"imageUrl\":\"\",\"description\":\"\",\"createdAt\":\"2026-12-20T15:45:07.191Z\"}",
+    "",
+    "Work 3"
+  ],
+  [
+    "demo-work-4",
+    "Work",
+    "",
+    "",
+    "{\"recordType\":\"work\",\"id\":\"demo-work-4\",\"name\":\"Work 4\",\"imageUrl\":\"\",\"description\":\"\",\"createdAt\":\"2026-12-20T15:45:07.191Z\"}",
+    "",
+    "Work 4"
+  ],
+  [
+    "demo-work-5",
+    "Work",
+    "",
+    "",
+    "{\"recordType\":\"work\",\"id\":\"demo-work-5\",\"name\":\"Work 5\",\"imageUrl\":\"\",\"description\":\"\",\"createdAt\":\"2026-12-20T15:45:07.191Z\"}",
+    "",
+    "Work 5"
+  ],
+  [
+    "demo-project-name-1",
+    "ProjectName",
+    "",
+    "Rajesh Malhotra",
+    "{\"recordType\":\"projectName\",\"id\":\"demo-project-name-1\",\"name\":\"Field Survey Batch 1\",\"createdById\":\"demo-hr-1\",\"createdByName\":\"Rajesh Malhotra\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-12T15:45:07.192Z\"}",
+    "",
+    "Field Survey Batch 1"
+  ],
+  [
+    "demo-project-name-2",
+    "ProjectName",
+    "",
+    "Rajesh Malhotra",
+    "{\"recordType\":\"projectName\",\"id\":\"demo-project-name-2\",\"name\":\"Coastal Census Drive\",\"createdById\":\"demo-hr-1\",\"createdByName\":\"Rajesh Malhotra\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-13T15:45:07.192Z\"}",
+    "",
+    "Coastal Census Drive"
+  ],
+  [
+    "demo-project-name-3",
+    "ProjectName",
+    "",
+    "Sunita Kapoor",
+    "{\"recordType\":\"projectName\",\"id\":\"demo-project-name-3\",\"name\":\"Metro Campus Audit\",\"createdById\":\"demo-hr-2\",\"createdByName\":\"Sunita Kapoor\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-14T15:45:07.192Z\"}",
+    "",
+    "Metro Campus Audit"
+  ],
+  [
+    "demo-project-name-4",
+    "ProjectName",
+    "",
+    "Sunita Kapoor",
+    "{\"recordType\":\"projectName\",\"id\":\"demo-project-name-4\",\"name\":\"Heritage Records Digitization\",\"createdById\":\"demo-hr-2\",\"createdByName\":\"Sunita Kapoor\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-15T15:45:07.192Z\"}",
+    "",
+    "Heritage Records Digitization"
+  ],
+  [
+    "demo-project-name-5",
+    "ProjectName",
+    "",
+    "Manoj Tiwari",
+    "{\"recordType\":\"projectName\",\"id\":\"demo-project-name-5\",\"name\":\"Rural Health Mapping\",\"createdById\":\"demo-hr-3\",\"createdByName\":\"Manoj Tiwari\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-16T15:45:07.192Z\"}",
+    "",
+    "Rural Health Mapping"
+  ],
+  [
+    "demo-project-name-6",
+    "ProjectName",
+    "",
+    "Manoj Tiwari",
+    "{\"recordType\":\"projectName\",\"id\":\"demo-project-name-6\",\"name\":\"District School Survey\",\"createdById\":\"demo-hr-3\",\"createdByName\":\"Manoj Tiwari\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-17T15:45:07.192Z\"}",
+    "",
+    "District School Survey"
+  ],
+  [
+    "demo-project-name-7",
+    "ProjectName",
+    "",
+    "Neha Saxena",
+    "{\"recordType\":\"projectName\",\"id\":\"demo-project-name-7\",\"name\":\"Urban Infra Verification\",\"createdById\":\"demo-hr-4\",\"createdByName\":\"Neha Saxena\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-18T15:45:07.192Z\"}",
+    "",
+    "Urban Infra Verification"
+  ],
+  [
+    "demo-project-name-8",
+    "ProjectName",
+    "",
+    "Neha Saxena",
+    "{\"recordType\":\"projectName\",\"id\":\"demo-project-name-8\",\"name\":\"Regional Archive Review\",\"createdById\":\"demo-hr-4\",\"createdByName\":\"Neha Saxena\",\"createdByRole\":\"hr\",\"createdAt\":\"2026-12-19T15:45:07.192Z\"}",
+    "",
+    "Regional Archive Review"
+  ],
+  [
+    "pname-gs1",
+    "ProjectName",
+    "",
+    "Administrator",
+    "{\"recordType\":\"projectName\",\"id\":\"pname-gs1\",\"name\":\"Gs1\",\"createdById\":\"demo-admin\",\"createdByName\":\"Administrator\",\"createdByRole\":\"admin\",\"createdAt\":\"2026-12-20T14:13:07.159Z\"}",
+    "",
+    "Gs1"
+  ]
+]
