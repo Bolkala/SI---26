@@ -1344,7 +1344,7 @@
       "projectName": "SI - 26",
       "workName": "Survey Report",
       "status": "Submitted for Review",
-      "photoUrl": "",
+      "photoUrl": "/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FSwati+Sharma%2FSwati_Sharma_0009_photo.jpg",
       "docsUrl": "",
       "videoUrl": "",
       "redFlag": false,
@@ -1379,7 +1379,7 @@
       "createdById": "demo-admin",
       "createdByName": "Administrator",
       "createdAt": "2026-12-24T11:41:13.513Z",
-      "updatedAt": "2026-12-24T11:41:13.513Z"
+      "updatedAt": "2026-12-24T11:41:47.656Z"
     },
     {
       "recordType": "fieldRecord",
@@ -1797,5 +1797,5 @@
     }
   ],
   "institution": [],
-  "updatedAt": "2026-12-24T11:41:15.117Z"
+  "updatedAt": "2026-12-24T11:41:50.175Z"
 }
