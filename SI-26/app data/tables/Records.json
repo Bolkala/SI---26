@@ -9,6 +9,15 @@
     "Note"
   ],
   [
+    "0008",
+    "Submitted for Review",
+    "",
+    "",
+    "{\"recordType\":\"fieldRecord\",\"kind\":\"form\",\"id\":\"rec-form-1798112382670\",\"serialNo\":\"0008\",\"title\":\"Varun Banerjee\",\"projectName\":\"SI - 26\",\"workName\":\"Survey Report\",\"status\":\"Submitted for Review\",\"photoUrl\":\"\",\"docsUrl\":\"\",\"videoUrl\":\"\",\"redFlag\":false,\"note\":\"St. Xavier Senior Secondary School • Bengaluru, Karnataka\",\"formFields\":{\"fullName\":\"Varun Banerjee\",\"guardianName\":\"Suresh Kumar\",\"schoolName\":\"St. Xavier Senior Secondary School\",\"age\":\"20\",\"dob\":\"2006-11-02\",\"gender\":\"Male\",\"category\":\"OBC\",\"state\":\"Karnataka\",\"city\":\"Bengaluru\",\"phone\":\"+91 9892872998\",\"email\":\"varun.banerjee.11@example.in\",\"address\":\"25, Park Avenue Road, Bengaluru, Karnataka\",\"examCenter\":\"SI - 26 Assessment Centre, Indiranagar, Bengaluru\",\"bloodGroup\":\"B-\",\"currentClass\":\"Class 11\",\"preferredLanguage\":\"Marathi\",\"guardianPhone\":\"+91 9774307308\",\"annualIncome\":\"₹1L – ₹3L\",\"hasInternet\":\"Yes\",\"deviceAvailable\":\"Laptop\",\"transportMode\":\"Bicycle\",\"scholarshipStatus\":\"Not Applied\",\"healthIssue\":\"Seasonal Allergy\",\"careerGoal\":\"Design\",\"surveyRemarks\":\"Requested bilingual question paper.\"},\"createdById\":\"demo-admin\",\"createdByName\":\"Administrator\",\"createdAt\":\"2026-12-24T11:39:42.669Z\",\"updatedAt\":\"2026-12-24T11:39:42.669Z\"}",
+    "",
+    "St. Xavier Senior Secondary School • Bengaluru, Karnataka"
+  ],
+  [
     "0007",
     "Published",
     "",
