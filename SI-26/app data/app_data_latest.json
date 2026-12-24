@@ -1389,7 +1389,7 @@
       "title": "Yash Sharma",
       "projectName": "SI - 26",
       "workName": "Survey Report",
-      "status": "Submitted for Review",
+      "status": "Published",
       "photoUrl": "",
       "docsUrl": "",
       "videoUrl": "",
@@ -1425,7 +1425,7 @@
       "createdById": "demo-admin",
       "createdByName": "Administrator",
       "createdAt": "2026-12-24T00:18:21.914Z",
-      "updatedAt": "2026-12-24T00:18:53.617Z"
+      "updatedAt": "2026-12-24T00:19:26.445Z"
     },
     {
       "recordType": "fieldRecord",
@@ -1751,5 +1751,5 @@
     }
   ],
   "institution": [],
-  "updatedAt": "2026-12-24T00:19:16.154Z"
+  "updatedAt": "2026-12-24T00:19:27.987Z"
 }
