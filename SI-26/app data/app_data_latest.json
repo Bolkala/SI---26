@@ -1344,7 +1344,7 @@
       "projectName": "Survey 2026",
       "workName": "Survey Report",
       "status": "Submitted for Review",
-      "photoUrl": "",
+      "photoUrl": "/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FPriya+Menon%2FPriya_Menon_0011_photo.jpg",
       "docsUrl": "",
       "videoUrl": "",
       "redFlag": false,
@@ -1379,7 +1379,7 @@
       "createdById": "demo-admin",
       "createdByName": "Administrator",
       "createdAt": "2026-12-24T12:39:02.789Z",
-      "updatedAt": "2026-12-24T12:39:02.789Z"
+      "updatedAt": "2026-12-24T12:39:25.014Z"
     },
     {
       "recordType": "fieldRecord",
@@ -1889,5 +1889,5 @@
     }
   ],
   "institution": [],
-  "updatedAt": "2026-12-24T12:39:04.387Z"
+  "updatedAt": "2026-12-24T12:39:26.919Z"
 }
