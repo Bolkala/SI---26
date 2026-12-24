@@ -2026,6 +2026,37 @@
       "updatedAt": "2026-12-24T00:18:30.203Z"
     }
   ],
-  "institution": [],
-  "updatedAt": "2026-12-24T14:21:35.230Z"
+  "institution": [
+    {
+      "id": "inst-1798122185002",
+      "serialNo": "INST-0001",
+      "status": "pending_review",
+      "title": "Nalanda Academic University",
+      "details": "Multidisciplinary campus featuring central research library, smart lecture halls, and solar-powered hostel blocks.",
+      "address": "Plot 14, Knowledge Park Road, Shivajinagar",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411005",
+      "institutionType": "University",
+      "establishedYear": "1998",
+      "affiliation": "UGC & NAAC Accredited",
+      "principalName": "Dr. Raghavendra Kulkarni",
+      "staffCount": "185",
+      "studentsCount": "3420",
+      "licenceNo": "EDU-MH-2026-84102",
+      "rating": "4.7 / 5",
+      "rank": "12",
+      "phone": "+91 20 2564 8120",
+      "email": "office@nalandaacademic.example.in",
+      "imageUrl": "/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FNalanda_Academic_University_INST-0001_image.jpg",
+      "videoUrl": "https://drive.google.com/file/d/1Survey2026InstDemo0001/view?usp=sharing",
+      "submittedBy": "Administrator",
+      "publishedAt": "",
+      "createdById": "demo-admin",
+      "createdByName": "Administrator",
+      "createdAt": "2026-12-24T14:23:05.001Z",
+      "updatedAt": "2026-12-24T14:23:05.001Z"
+    }
+  ],
+  "updatedAt": "2026-12-24T14:23:06.593Z"
 }
