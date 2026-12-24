@@ -1389,7 +1389,7 @@
       "title": "Nikhil Joshi",
       "projectName": "Survey 2026",
       "workName": "Survey Report",
-      "status": "Submitted for Review",
+      "status": "Published",
       "photoUrl": "/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FNikhil+Joshi%2FNikhil_Joshi_0012_photo.jpg",
       "docsUrl": "",
       "videoUrl": "",
@@ -1425,7 +1425,7 @@
       "createdById": "demo-admin",
       "createdByName": "Administrator",
       "createdAt": "2026-12-24T13:04:12.775Z",
-      "updatedAt": "2026-12-24T13:04:34.317Z"
+      "updatedAt": "2026-12-24T13:12:02.004Z"
     },
     {
       "recordType": "fieldRecord",
@@ -1981,5 +1981,5 @@
     }
   ],
   "institution": [],
-  "updatedAt": "2026-12-24T13:11:56.011Z"
+  "updatedAt": "2026-12-24T13:12:03.561Z"
 }
