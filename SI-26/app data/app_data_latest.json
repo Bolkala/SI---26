@@ -1344,7 +1344,7 @@
       "projectName": "Survey 2026",
       "workName": "Survey Report",
       "status": "Submitted for Review",
-      "photoUrl": "",
+      "photoUrl": "/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FRiya+Gupta%2FRiya_Gupta_0013_photo.jpg",
       "docsUrl": "",
       "videoUrl": "",
       "redFlag": false,
@@ -1379,7 +1379,7 @@
       "createdById": "demo-admin",
       "createdByName": "Administrator",
       "createdAt": "2026-12-24T13:11:24.815Z",
-      "updatedAt": "2026-12-24T13:11:24.815Z"
+      "updatedAt": "2026-12-24T13:11:51.051Z"
     },
     {
       "recordType": "fieldRecord",
@@ -1981,5 +1981,5 @@
     }
   ],
   "institution": [],
-  "updatedAt": "2026-12-24T13:11:26.476Z"
+  "updatedAt": "2026-12-24T13:11:52.624Z"
 }
