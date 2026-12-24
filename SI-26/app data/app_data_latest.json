@@ -1343,7 +1343,7 @@
       "title": "Vivaan Iyer",
       "projectName": "Survey 2026",
       "workName": "Survey Report",
-      "status": "Submitted for Review",
+      "status": "Published",
       "photoUrl": "",
       "docsUrl": "",
       "videoUrl": "",
@@ -1379,7 +1379,7 @@
       "createdById": "demo-admin",
       "createdByName": "Administrator",
       "createdAt": "2026-12-24T13:34:37.466Z",
-      "updatedAt": "2026-12-24T13:34:37.466Z"
+      "updatedAt": "2026-12-24T13:34:45.611Z"
     },
     {
       "recordType": "fieldRecord",
@@ -2027,5 +2027,5 @@
     }
   ],
   "institution": [],
-  "updatedAt": "2026-12-24T13:34:39.110Z"
+  "updatedAt": "2026-12-24T13:34:47.173Z"
 }
