@@ -1,0 +1,20 @@
+{
+  "name": "Greenfield Public Academy (Hyderabad)",
+  "institutionType": "Public Academy",
+  "address": "Plot 30, Academic Enclave, Hyderabad",
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "pincode": "500081",
+  "principalName": "Prof. Arvind Nair",
+  "establishedYear": "2006",
+  "affiliation": "CBSE Board",
+  "staffCount": "177",
+  "studentsCount": "3186",
+  "licenceNo": "EDU-TS-2026-89038",
+  "rating": "4.1 / 5",
+  "rank": "34",
+  "phone": "+91 4764 1191",
+  "email": "office@greenfieldpublicac.example.in",
+  "details": "Public Academy located in Hyderabad, Telangana with modern laboratories, digital classrooms, library wing, and dedicated campus facilities.",
+  "videoUrl": "https://drive.google.com/file/d/1Survey2026InstDemo0018GPCS/view?usp=sharing"
+}

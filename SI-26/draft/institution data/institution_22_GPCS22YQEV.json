@@ -1,0 +1,20 @@
+{
+  "name": "Nalanda Engineering Institute (New Delhi)",
+  "institutionType": "Engineering Institute",
+  "address": "Plot 34, Academic Enclave, New Delhi",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "pincode": "110001",
+  "principalName": "Dr. Meena Iyer",
+  "establishedYear": "1974",
+  "affiliation": "NAAC A+ Grade",
+  "staffCount": "253",
+  "studentsCount": "5566",
+  "licenceNo": "EDU-DL-2026-16603",
+  "rating": "4.4 / 5",
+  "rank": "62",
+  "phone": "+91 4211 5313",
+  "email": "office@nalandaengineering.example.in",
+  "details": "Engineering Institute located in New Delhi, Delhi with modern laboratories, digital classrooms, library wing, and dedicated campus facilities.",
+  "videoUrl": "https://drive.google.com/file/d/1Survey2026InstDemo0022GPCS/view?usp=sharing"
+}

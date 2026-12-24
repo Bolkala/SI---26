@@ -1,0 +1,20 @@
+{
+  "name": "Nalanda Public Academy (Pune)",
+  "institutionType": "Public Academy",
+  "address": "Plot 22, Academic Enclave, Pune",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "pincode": "411005",
+  "principalName": "Prof. Arvind Nair",
+  "establishedYear": "2018",
+  "affiliation": "NAAC A+ Grade",
+  "staffCount": "235",
+  "studentsCount": "4230",
+  "licenceNo": "EDU-MH-2026-53910",
+  "rating": "4.4 / 5",
+  "rank": "73",
+  "phone": "+91 9414 4642",
+  "email": "office@nalandapublicacade.example.in",
+  "details": "Public Academy located in Pune, Maharashtra with modern laboratories, digital classrooms, library wing, and dedicated campus facilities.",
+  "videoUrl": "https://drive.google.com/file/d/1Survey2026InstDemo0010GPCR/view?usp=sharing"
+}

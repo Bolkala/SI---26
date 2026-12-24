@@ -1,0 +1,20 @@
+{
+  "name": "Greenfield Engineering Institute (Ahmedabad)",
+  "institutionType": "Engineering Institute",
+  "address": "Plot 18, Academic Enclave, Ahmedabad",
+  "city": "Ahmedabad",
+  "state": "Gujarat",
+  "pincode": "380009",
+  "principalName": "Dr. Meena Iyer",
+  "establishedYear": "1998",
+  "affiliation": "CBSE Board",
+  "staffCount": "159",
+  "studentsCount": "3498",
+  "licenceNo": "EDU-GJ-2026-36346",
+  "rating": "4.1 / 5",
+  "rank": "45",
+  "phone": "+91 7805 3486",
+  "email": "office@greenfieldengineer.example.in",
+  "details": "Engineering Institute located in Ahmedabad, Gujarat with modern laboratories, digital classrooms, library wing, and dedicated campus facilities.",
+  "videoUrl": "https://drive.google.com/file/d/1Survey2026InstDemo0006GPCQ/view?usp=sharing"
+}

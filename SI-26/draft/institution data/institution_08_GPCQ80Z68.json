@@ -1,0 +1,20 @@
+{
+  "name": "Horizon University (Hyderabad)",
+  "institutionType": "University",
+  "address": "Plot 20, Academic Enclave, Hyderabad",
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "pincode": "500081",
+  "principalName": "Dr. Rajesh Kulkarni",
+  "establishedYear": "2008",
+  "affiliation": "AICTE & State University",
+  "staffCount": "197",
+  "studentsCount": "3152",
+  "licenceNo": "EDU-TS-2026-45128",
+  "rating": "4.7 / 5",
+  "rank": "59",
+  "phone": "+91 4037 7946",
+  "email": "office@horizonuniversityh.example.in",
+  "details": "University located in Hyderabad, Telangana with modern laboratories, digital classrooms, library wing, and dedicated campus facilities.",
+  "videoUrl": "https://drive.google.com/file/d/1Survey2026InstDemo0008GPCQ/view?usp=sharing"
+}

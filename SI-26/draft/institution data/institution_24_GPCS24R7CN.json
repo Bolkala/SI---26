@@ -1,0 +1,20 @@
+{
+  "name": "National University (Kolkata)",
+  "institutionType": "University",
+  "address": "Plot 36, Academic Enclave, Kolkata",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "pincode": "700106",
+  "principalName": "Dr. Rajesh Kulkarni",
+  "establishedYear": "1984",
+  "affiliation": "CBSE Board",
+  "staffCount": "81",
+  "studentsCount": "1296",
+  "licenceNo": "EDU-WB-2026-25385",
+  "rating": "4.1 / 5",
+  "rank": "76",
+  "phone": "+91 5501 2205",
+  "email": "office@nationaluniversity.example.in",
+  "details": "University located in Kolkata, West Bengal with modern laboratories, digital classrooms, library wing, and dedicated campus facilities.",
+  "videoUrl": "https://drive.google.com/file/d/1Survey2026InstDemo0024GPCS/view?usp=sharing"
+}
