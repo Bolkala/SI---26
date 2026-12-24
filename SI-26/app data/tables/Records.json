@@ -72,15 +72,6 @@
     "Delhi Public Academy, Sector 14 • Pune, Maharashtra"
   ],
   [
-    "0008",
-    "Published",
-    "",
-    "",
-    "{\"recordType\":\"fieldRecord\",\"kind\":\"form\",\"id\":\"rec-form-1797960255290\",\"serialNo\":\"0008\",\"title\":\"Rohan Deshmukh\",\"projectName\":\"SI - 26\",\"workName\":\"Admit Card Entry\",\"status\":\"Published\",\"photoUrl\":\"\",\"docsUrl\":\"\",\"videoUrl\":\"\",\"redFlag\":false,\"note\":\"Tagore Memorial Senior School • Jaipur, Rajasthan\",\"formFields\":{\"fullName\":\"Rohan Deshmukh\",\"guardianName\":\"Harish Malhotra\",\"schoolName\":\"Tagore Memorial Senior School\",\"age\":\"20\",\"dob\":\"2006-01-09\",\"gender\":\"Male\",\"category\":\"EWS\",\"state\":\"Rajasthan\",\"city\":\"Jaipur\",\"phone\":\"+91 9895105966\",\"email\":\"rohan.deshmukh97@example.in\",\"address\":\"46, Park Avenue Road, Jaipur, Rajasthan\",\"examCenter\":\"SI - 26 Academic Wing, Malviya Nagar, Jaipur\",\"bloodGroup\":\"B+\",\"currentClass\":\"Diploma\",\"preferredLanguage\":\"Marathi\",\"guardianPhone\":\"+91 9730954166\",\"annualIncome\":\"₹1L – ₹3L\",\"hasInternet\":\"Yes\",\"deviceAvailable\":\"Smartphone\",\"transportMode\":\"Walk\",\"scholarshipStatus\":\"Not Applied\",\"healthIssue\":\"None\",\"careerGoal\":\"Design\",\"surveyRemarks\":\"First generation college applicant.\"},\"createdById\":\"demo-admin\",\"createdByName\":\"Administrator\",\"createdAt\":\"2026-12-22T17:24:15.290Z\",\"updatedAt\":\"2026-12-22T17:24:58.932Z\"}",
-    "",
-    "Tagore Memorial Senior School • Jaipur, Rajasthan"
-  ],
-  [
     "0005",
     "Submitted for Review",
     "",
