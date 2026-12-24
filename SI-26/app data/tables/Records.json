@@ -9,6 +9,15 @@
     "Note"
   ],
   [
+    "0002",
+    "Submitted for Review",
+    "",
+    "",
+    "{\"recordType\":\"fieldRecord\",\"kind\":\"form\",\"id\":\"rec-form-1798070866098\",\"serialNo\":\"0002\",\"title\":\"Diya Banerjee\",\"projectName\":\"SI - 26\",\"workName\":\"Survey Report\",\"status\":\"Submitted for Review\",\"photoUrl\":\"\",\"docsUrl\":\"\",\"videoUrl\":\"\",\"redFlag\":false,\"note\":\"Tagore Memorial Senior School • Kolkata, West Bengal\",\"formFields\":{\"fullName\":\"Diya Banerjee\",\"guardianName\":\"Subhash Banerjee\",\"schoolName\":\"Tagore Memorial Senior School\",\"age\":\"19\",\"dob\":\"2007-08-22\",\"gender\":\"Female\",\"category\":\"General\",\"state\":\"West Bengal\",\"city\":\"Kolkata\",\"phone\":\"+91 9830145102\",\"email\":\"diya.banerjee02@example.in\",\"address\":\"18, Salt Lake Sector 2, Kolkata, West Bengal\",\"examCenter\":\"SI - 26 Heritage Centre, Salt Lake, Kolkata\",\"bloodGroup\":\"A+\",\"currentClass\":\"Undergraduate\",\"preferredLanguage\":\"Bengali\",\"guardianPhone\":\"+91 9730145102\",\"annualIncome\":\"₹6L – ₹10L\",\"hasInternet\":\"Yes\",\"deviceAvailable\":\"Smartphone\",\"transportMode\":\"Metro\",\"scholarshipStatus\":\"Applied\",\"healthIssue\":\"Wears Specs\",\"careerGoal\":\"Medicine\",\"surveyRemarks\":\"Strong academic record in biology and chemistry.\"},\"createdById\":\"demo-admin\",\"createdByName\":\"Administrator\",\"createdAt\":\"2026-12-24T00:07:46.098Z\",\"updatedAt\":\"2026-12-24T00:08:08.364Z\"}",
+    "",
+    "Tagore Memorial Senior School • Kolkata, West Bengal"
+  ],
+  [
     "0001",
     "Submitted for Review",
     "",
