@@ -9,6 +9,15 @@
     "Note"
   ],
   [
+    "0006",
+    "Submitted for Review",
+    "",
+    "",
+    "{\"recordType\":\"fieldRecord\",\"kind\":\"form\",\"id\":\"rec-form-1798071501914\",\"serialNo\":\"0006\",\"title\":\"Yash Sharma\",\"projectName\":\"SI - 26\",\"workName\":\"Survey Report\",\"status\":\"Submitted for Review\",\"photoUrl\":\"\",\"docsUrl\":\"\",\"videoUrl\":\"\",\"redFlag\":false,\"note\":\"Vidya Bhawan Secondary School • Kochi, Kerala\",\"formFields\":{\"fullName\":\"Yash Sharma\",\"guardianName\":\"Harish Malhotra\",\"schoolName\":\"Vidya Bhawan Secondary School\",\"age\":\"18\",\"dob\":\"2008-07-19\",\"gender\":\"Male\",\"category\":\"EWS\",\"state\":\"Kerala\",\"city\":\"Kochi\",\"phone\":\"+91 9886586756\",\"email\":\"yash.sharma.9@example.in\",\"address\":\"23, Park Avenue Road, Kochi, Kerala\",\"examCenter\":\"SI - 26 South Wing, Kakkanad, Kochi\",\"bloodGroup\":\"A-\",\"currentClass\":\"Diploma\",\"preferredLanguage\":\"Hindi\",\"guardianPhone\":\"+91 9714501010\",\"annualIncome\":\"Above ₹10L\",\"hasInternet\":\"Yes\",\"deviceAvailable\":\"Shared Device\",\"transportMode\":\"Two-Wheeler\",\"scholarshipStatus\":\"Applied\",\"healthIssue\":\"Wears Specs\",\"careerGoal\":\"Civil Services\",\"surveyRemarks\":\"Needs morning exam slot if available.\"},\"createdById\":\"demo-admin\",\"createdByName\":\"Administrator\",\"createdAt\":\"2026-12-24T00:18:21.914Z\",\"updatedAt\":\"2026-12-24T00:18:21.914Z\"}",
+    "",
+    "Vidya Bhawan Secondary School • Kochi, Kerala"
+  ],
+  [
     "0005",
     "Submitted for Review",
     "",
