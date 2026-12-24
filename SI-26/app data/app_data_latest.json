@@ -2028,6 +2028,36 @@
   ],
   "institution": [
     {
+      "id": "inst-1798122197475",
+      "serialNo": "INST-0002",
+      "status": "pending_review",
+      "title": "Heritage Senior Secondary Academy",
+      "details": "Red-brick heritage school campus equipped with science laboratories, auditorium, sports field, and digital classrooms.",
+      "address": "28, Mall Road Cantonment",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "pincode": "226002",
+      "institutionType": "Senior Secondary School",
+      "establishedYear": "1974",
+      "affiliation": "CBSE Board",
+      "principalName": "Mrs. Sunita Verma",
+      "staffCount": "92",
+      "studentsCount": "1860",
+      "licenceNo": "EDU-UP-2026-39214",
+      "rating": "4.5 / 5",
+      "rank": "28",
+      "phone": "+91 522 248 7731",
+      "email": "admin@heritageacademy.example.in",
+      "imageUrl": "/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FHeritage_Senior_Secondary_Academy_INST-0002_image.jpg",
+      "videoUrl": "https://drive.google.com/file/d/1Survey2026InstDemo0002/view?usp=sharing",
+      "submittedBy": "Administrator",
+      "publishedAt": "",
+      "createdById": "demo-admin",
+      "createdByName": "Administrator",
+      "createdAt": "2026-12-24T14:23:17.474Z",
+      "updatedAt": "2026-12-24T14:23:17.474Z"
+    },
+    {
       "id": "inst-1798122185002",
       "serialNo": "INST-0001",
       "status": "pending_review",
@@ -2058,5 +2088,5 @@
       "updatedAt": "2026-12-24T14:23:05.001Z"
     }
   ],
-  "updatedAt": "2026-12-24T14:23:06.593Z"
+  "updatedAt": "2026-12-24T14:23:19.062Z"
 }
