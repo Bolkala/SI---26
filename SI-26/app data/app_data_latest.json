@@ -1343,7 +1343,7 @@
       "title": "Kriti Nair",
       "projectName": "SI - 26",
       "workName": "Survey Report",
-      "status": "Submitted for Review",
+      "status": "Published",
       "photoUrl": "",
       "docsUrl": "",
       "videoUrl": "",
@@ -1379,7 +1379,7 @@
       "createdById": "demo-admin",
       "createdByName": "Administrator",
       "createdAt": "2026-12-24T00:18:44.054Z",
-      "updatedAt": "2026-12-24T00:18:44.054Z"
+      "updatedAt": "2026-12-24T00:19:14.601Z"
     },
     {
       "recordType": "fieldRecord",
@@ -1751,5 +1751,5 @@
     }
   ],
   "institution": [],
-  "updatedAt": "2026-12-24T00:18:55.200Z"
+  "updatedAt": "2026-12-24T00:19:16.154Z"
 }
