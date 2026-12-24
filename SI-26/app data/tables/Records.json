@@ -9,6 +9,15 @@
     "Note"
   ],
   [
+    "0012",
+    "Submitted for Review",
+    "",
+    "",
+    "{\"recordType\":\"fieldRecord\",\"kind\":\"form\",\"id\":\"rec-form-1798117452775\",\"serialNo\":\"0012\",\"title\":\"Nikhil Joshi\",\"projectName\":\"Survey 2026\",\"workName\":\"Survey Report\",\"status\":\"Submitted for Review\",\"photoUrl\":\"\",\"docsUrl\":\"\",\"videoUrl\":\"\",\"redFlag\":false,\"note\":\"Saraswati Shiksha Niketan • Jaipur, Rajasthan\",\"formFields\":{\"fullName\":\"Nikhil Joshi\",\"guardianName\":\"Dinesh Patel\",\"schoolName\":\"Saraswati Shiksha Niketan\",\"age\":\"17\",\"dob\":\"2009-07-22\",\"gender\":\"Male\",\"category\":\"General\",\"state\":\"Rajasthan\",\"city\":\"Jaipur\",\"phone\":\"+91 9882836830\",\"email\":\"nikhil.joshi.15@example.in\",\"address\":\"29, Park Avenue Road, Jaipur, Rajasthan\",\"examCenter\":\"SI - 26 Academic Wing, Malviya Nagar, Jaipur\",\"bloodGroup\":\"AB-\",\"currentClass\":\"Class 10\",\"preferredLanguage\":\"Malayalam\",\"guardianPhone\":\"+91 9778638569\",\"annualIncome\":\"Below ₹1L\",\"hasInternet\":\"Yes\",\"deviceAvailable\":\"Smartphone\",\"transportMode\":\"Bus\",\"scholarshipStatus\":\"Applied\",\"healthIssue\":\"Seasonal Allergy\",\"careerGoal\":\"Medicine\",\"surveyRemarks\":\"Regular attendance and active in science club.\"},\"createdById\":\"demo-admin\",\"createdByName\":\"Administrator\",\"createdAt\":\"2026-12-24T13:04:12.775Z\",\"updatedAt\":\"2026-12-24T13:04:12.775Z\"}",
+    "",
+    "Saraswati Shiksha Niketan • Jaipur, Rajasthan"
+  ],
+  [
     "0011",
     "Submitted for Review",
     "/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FPriya+Menon%2FPriya_Menon_0011_photo.jpg",
