@@ -1699,12 +1699,12 @@
       "recordType": "fieldRecord",
       "kind": "form",
       "id": "rec-form-1798219339554",
-      "serialNo": "0001",
+      "serialNo": "AD10001",
       "title": "Aarav Kulkarni",
       "projectName": "Survey 2026",
       "workName": "Survey Report",
-      "status": "Submitted for Review",
-      "photoUrl": "",
+      "status": "Published",
+      "photoUrl": "/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_AD10001_photo.jpg",
       "docsUrl": "",
       "videoUrl": "",
       "redFlag": false,
@@ -1734,12 +1734,17 @@
         "scholarshipStatus": "Not Applied",
         "healthIssue": "None",
         "careerGoal": "Engineering",
-        "surveyRemarks": "Regular attendance and active in science club."
+        "surveyRemarks": "Regular attendance and active in science club.",
+        "publishedById": "demo-admin",
+        "publishedByName": "Administrator",
+        "publishedByEmployeeId": "AD - 1",
+        "publishedAt": "2026-12-25T17:22:24.980Z",
+        "documentsJson": "{\"aadhar\":[\"/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_AD10001_aadhar_1.jpg\"],\"marksheet\":[\"/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_AD10001_marksheet_1.jpg\"],\"pan\":[\"/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_AD10001_pan_1.jpg\"],\"schoolCert\":[\"/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_AD10001_schoolCert_1.jpg\"]}"
       },
       "createdById": "demo-admin",
       "createdByName": "Administrator",
       "createdAt": "2026-12-25T17:22:19.554Z",
-      "updatedAt": "2026-12-25T17:22:19.554Z"
+      "updatedAt": "2026-12-25T17:22:44.747Z"
     },
     {
       "recordType": "fieldRecord",
@@ -2890,5 +2895,5 @@
       "updatedAt": "2026-12-24T14:23:05.001Z"
     }
   ],
-  "updatedAt": "2026-12-25T17:22:30.491Z"
+  "updatedAt": "2026-12-25T17:22:46.345Z"
 }
