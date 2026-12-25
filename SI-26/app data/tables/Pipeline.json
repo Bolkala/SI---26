@@ -1,1 +1,81 @@
-{"items":[{"id":"pipe-1798219325450-0001","serialNo":"AD10001","baseSerialNo":"0001","stage":"published","cameraPhotoUrl":"/src/assets/draft/portrait/portrait_01.jpg","documents":{"aadhar":["/src/assets/draft/adhar/adhar_01.jpg"],"marksheet":["/src/assets/draft/marksheet/marksheet_01.jpg"],"pan":["/src/assets/draft/pan/pan_01.jpg"],"schoolCert":["/src/assets/draft/school%20certificate/school_certificate_01.jpg"]},"formData":{"fullName":"Aarav Kulkarni","guardianName":"Mahesh Kulkarni","dob":"2008-03-14","age":"18","gender":"Male","category":"General","state":"Maharashtra","city":"Pune","schoolName":"Delhi Public Academy, Sector 14","phone":"+91 9821045101","guardianPhone":"+91 9721045101","email":"aarav.kulkarni01@example.in","address":"24, Shivaji Nagar Road, Pune, Maharashtra","examCenter":"Survey 2026 Regional Hall, Shivajinagar, Pune","bloodGroup":"O+","currentClass":"Class 12","preferredLanguage":"Marathi","annualIncome":"₹3L – ₹6L","hasInternet":"Yes","deviceAvailable":"Laptop","transportMode":"Bus","scholarshipStatus":"Not Applied","healthIssue":"None","careerGoal":"Engineering","surveyRemarks":"Regular attendance and active in science club."},"returnReason":"","capturedBy":"Administrator","submittedBy":"Administrator","publishedById":"demo-admin","publishedByName":"Administrator","publishedByEmployeeId":"AD - 1","createdAt":"2026-12-25T17:22:05.450Z","updatedAt":"2026-12-25T17:22:24.980Z","submittedAt":"2026-12-25T17:22:19.549Z","publishedAt":"2026-12-25T17:22:24.980Z","draftReportUrl":"","draftReportFileName":"","publishedReportUrl":"/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fapp+data%2Fpublish+Reports%2FAarav_Kulkarni_AD10001_survey_report.pdf","publishedReportFileName":"Aarav_Kulkarni_AD10001_survey_report.pdf","driveImageUrls":["/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_photo.jpg","/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_aadhar_1.jpg","/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_marksheet_1.jpg","/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_pan_1.jpg","/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_schoolCert_1.jpg"],"driveImageFileNames":["Aarav_Kulkarni_0001_photo.jpg","Aarav_Kulkarni_0001_aadhar_1.jpg","Aarav_Kulkarni_0001_marksheet_1.jpg","Aarav_Kulkarni_0001_pan_1.jpg","Aarav_Kulkarni_0001_schoolCert_1.jpg"]}],"nextCounter":2,"updatedAt":"2026-12-25T17:28:26.258Z"}
+{
+  "items": [
+    {
+      "id": "pipe-1798219325450-0001",
+      "serialNo": "AD10001",
+      "baseSerialNo": "0001",
+      "stage": "published",
+      "cameraPhotoUrl": "/src/assets/draft/portrait/portrait_01.jpg",
+      "documents": {
+        "aadhar": [
+          "/src/assets/draft/adhar/adhar_01.jpg"
+        ],
+        "marksheet": [
+          "/src/assets/draft/marksheet/marksheet_01.jpg"
+        ],
+        "pan": [
+          "/src/assets/draft/pan/pan_01.jpg"
+        ],
+        "schoolCert": [
+          "/src/assets/draft/school%20certificate/school_certificate_01.jpg"
+        ]
+      },
+      "formData": {
+        "fullName": "Aarav Kulkarni",
+        "guardianName": "Mahesh Kulkarni",
+        "dob": "2008-03-14",
+        "age": "18",
+        "gender": "Male",
+        "category": "General",
+        "state": "Maharashtra",
+        "city": "Pune",
+        "schoolName": "Delhi Public Academy, Sector 14",
+        "phone": "+91 9821045101",
+        "guardianPhone": "+91 9721045101",
+        "email": "aarav.kulkarni01@example.in",
+        "address": "24, Shivaji Nagar Road, Pune, Maharashtra",
+        "examCenter": "Survey 2026 Regional Hall, Shivajinagar, Pune",
+        "bloodGroup": "O+",
+        "currentClass": "Class 12",
+        "preferredLanguage": "Marathi",
+        "annualIncome": "₹3L – ₹6L",
+        "hasInternet": "Yes",
+        "deviceAvailable": "Laptop",
+        "transportMode": "Bus",
+        "scholarshipStatus": "Not Applied",
+        "healthIssue": "None",
+        "careerGoal": "Engineering",
+        "surveyRemarks": "Regular attendance and active in science club."
+      },
+      "returnReason": "",
+      "capturedBy": "Administrator",
+      "submittedBy": "Administrator",
+      "publishedById": "demo-admin",
+      "publishedByName": "Administrator",
+      "publishedByEmployeeId": "AD - 1",
+      "createdAt": "2026-12-25T17:22:05.450Z",
+      "updatedAt": "2026-12-25T17:22:24.980Z",
+      "submittedAt": "2026-12-25T17:22:19.549Z",
+      "publishedAt": "2026-12-25T17:22:24.980Z",
+      "draftReportFileName": "",
+      "publishedReportUrl": "/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fapp+data%2Fpublish+Reports%2FAarav_Kulkarni_AD10001_survey_report.pdf",
+      "publishedReportFileName": "Aarav_Kulkarni_AD10001_survey_report.pdf",
+      "driveImageUrls": [
+        "/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_photo.jpg",
+        "/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_aadhar_1.jpg",
+        "/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_marksheet_1.jpg",
+        "/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_pan_1.jpg",
+        "/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_schoolCert_1.jpg"
+      ],
+      "driveImageFileNames": [
+        "Aarav_Kulkarni_0001_photo.jpg",
+        "Aarav_Kulkarni_0001_aadhar_1.jpg",
+        "Aarav_Kulkarni_0001_marksheet_1.jpg",
+        "Aarav_Kulkarni_0001_pan_1.jpg",
+        "Aarav_Kulkarni_0001_schoolCert_1.jpg"
+      ]
+    }
+  ],
+  "nextCounter": 2,
+  "updatedAt": "2026-12-25T17:30:21.130Z"
+}
