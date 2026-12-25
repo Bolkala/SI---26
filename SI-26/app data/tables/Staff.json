@@ -339,7 +339,7 @@
   ],
   [
     "Arjun Das",
-    "EM - 18",
+    "EM - 16",
     "employee",
     "arjun.das",
     "",
@@ -348,11 +348,11 @@
     "Employee",
     "",
     "4.5",
-    "{\"id\":\"emp-1798122715921\",\"username\":\"arjun.das\",\"passwordHash\":\"cce5cdd9e5c106e69bbbcb79ff54f132:3bfb02a0ff82b1ed644157f156b8578e1b6cba8bc0e2235798a737ed48a23269\",\"role\":\"employee\",\"fullName\":\"Arjun Das\",\"email\":\"\",\"phone\":\"\",\"employeeId\":\"EM - 18\",\"department\":\"Operations\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"\",\"dateOfJoining\":\"2026-12-24\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"\",\"address\":\"\",\"emergencyContactName\":\"\",\"emergencyContactPhone\":\"\",\"bio\":\"\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-24T14:31:55.920Z\",\"updatedAt\":\"2026-12-24T14:31:55.920Z\"}"
+    "{\"id\":\"emp-1798122715921\",\"username\":\"arjun.das\",\"passwordHash\":\"cce5cdd9e5c106e69bbbcb79ff54f132:3bfb02a0ff82b1ed644157f156b8578e1b6cba8bc0e2235798a737ed48a23269\",\"role\":\"employee\",\"fullName\":\"Arjun Das\",\"email\":\"\",\"phone\":\"\",\"employeeId\":\"EM - 16\",\"department\":\"Operations\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"\",\"dateOfJoining\":\"2026-12-24\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"\",\"address\":\"\",\"emergencyContactName\":\"\",\"emergencyContactPhone\":\"\",\"bio\":\"\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-24T14:31:55.920Z\",\"updatedAt\":\"2026-12-24T14:31:55.920Z\"}"
   ],
   [
     "Neha Choudhary",
-    "EM - 19",
+    "EM - 17",
     "employee",
     "neha.choudhary",
     "",
@@ -361,11 +361,11 @@
     "Employee",
     "",
     "4.5",
-    "{\"id\":\"emp-1798123290849\",\"username\":\"neha.choudhary\",\"passwordHash\":\"39e57a6003d03e7e718f4f24f375a88f:7edbd037f468d36e70325d6ff6c8ac4728656fa817c0eee38a5c8653659467c9\",\"role\":\"employee\",\"fullName\":\"Neha Choudhary\",\"email\":\"\",\"phone\":\"\",\"employeeId\":\"EM - 19\",\"department\":\"Operations\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"\",\"dateOfJoining\":\"2026-12-24\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"\",\"address\":\"\",\"emergencyContactName\":\"\",\"emergencyContactPhone\":\"\",\"bio\":\"\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-24T14:41:30.848Z\",\"updatedAt\":\"2026-12-24T14:41:30.848Z\"}"
+    "{\"id\":\"emp-1798123290849\",\"username\":\"neha.choudhary\",\"passwordHash\":\"39e57a6003d03e7e718f4f24f375a88f:7edbd037f468d36e70325d6ff6c8ac4728656fa817c0eee38a5c8653659467c9\",\"role\":\"employee\",\"fullName\":\"Neha Choudhary\",\"email\":\"\",\"phone\":\"\",\"employeeId\":\"EM - 17\",\"department\":\"Operations\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"\",\"dateOfJoining\":\"2026-12-24\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"\",\"address\":\"\",\"emergencyContactName\":\"\",\"emergencyContactPhone\":\"\",\"bio\":\"\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-24T14:41:30.848Z\",\"updatedAt\":\"2026-12-24T14:41:30.848Z\"}"
   ],
   [
     "Sneha Kulkarni",
-    "EM - 20",
+    "EM - 18",
     "employee",
     "sneha.kulkarni",
     "",
@@ -374,11 +374,11 @@
     "Employee",
     "",
     "4.5",
-    "{\"id\":\"emp-1798191467177\",\"username\":\"sneha.kulkarni\",\"passwordHash\":\"d9205c46d47cab7fe3ba0212e1d4fe23:7043e0df9cb23c16ad58cb0702a7a838ba7ee51cb8cccc6d28fd394c2bb6519b\",\"role\":\"employee\",\"fullName\":\"Sneha Kulkarni\",\"email\":\"\",\"phone\":\"\",\"employeeId\":\"EM - 20\",\"department\":\"Operations\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"\",\"dateOfJoining\":\"2026-12-25\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"\",\"address\":\"\",\"emergencyContactName\":\"\",\"emergencyContactPhone\":\"\",\"bio\":\"\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-25T09:37:47.176Z\",\"updatedAt\":\"2026-12-25T09:37:47.176Z\"}"
+    "{\"id\":\"emp-1798191467177\",\"username\":\"sneha.kulkarni\",\"passwordHash\":\"d9205c46d47cab7fe3ba0212e1d4fe23:7043e0df9cb23c16ad58cb0702a7a838ba7ee51cb8cccc6d28fd394c2bb6519b\",\"role\":\"employee\",\"fullName\":\"Sneha Kulkarni\",\"email\":\"\",\"phone\":\"\",\"employeeId\":\"EM - 18\",\"department\":\"Operations\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"\",\"dateOfJoining\":\"2026-12-25\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"\",\"address\":\"\",\"emergencyContactName\":\"\",\"emergencyContactPhone\":\"\",\"bio\":\"\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-25T09:37:47.176Z\",\"updatedAt\":\"2026-12-25T09:37:47.176Z\"}"
   ],
   [
     "Priya Nair",
-    "EM - 21",
+    "EM - 19",
     "employee",
     "priya.nair",
     "",
@@ -387,11 +387,11 @@
     "Employee",
     "",
     "4.5",
-    "{\"id\":\"emp-1798199303434\",\"username\":\"priya.nair\",\"passwordHash\":\"0cc4d041fbbbfe0adf9bbb621f0e7d46:8019e5cf5504579ae8422d3e92182464c009dfabd02e83c14a815437c004094e\",\"role\":\"employee\",\"fullName\":\"Priya Nair\",\"email\":\"\",\"phone\":\"\",\"employeeId\":\"EM - 21\",\"department\":\"Operations\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"\",\"dateOfJoining\":\"2026-12-25\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"\",\"address\":\"\",\"emergencyContactName\":\"\",\"emergencyContactPhone\":\"\",\"bio\":\"\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-25T11:48:23.433Z\",\"updatedAt\":\"2026-12-25T11:48:23.433Z\"}"
+    "{\"id\":\"emp-1798199303434\",\"username\":\"priya.nair\",\"passwordHash\":\"0cc4d041fbbbfe0adf9bbb621f0e7d46:8019e5cf5504579ae8422d3e92182464c009dfabd02e83c14a815437c004094e\",\"role\":\"employee\",\"fullName\":\"Priya Nair\",\"email\":\"\",\"phone\":\"\",\"employeeId\":\"EM - 19\",\"department\":\"Operations\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"\",\"dateOfJoining\":\"2026-12-25\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"\",\"address\":\"\",\"emergencyContactName\":\"\",\"emergencyContactPhone\":\"\",\"bio\":\"\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-25T11:48:23.433Z\",\"updatedAt\":\"2026-12-25T11:48:23.433Z\"}"
   ],
   [
     "Tanvi Deshpande",
-    "EM - 22",
+    "EM - 20",
     "employee",
     "Tanvi Deshpande",
     "tanvi.deshpande@si26.org",
@@ -400,11 +400,24 @@
     "Documentation Analyst",
     "",
     "4.5",
-    "{\"id\":\"emp-1797780813087\",\"username\":\"Tanvi Deshpande\",\"passwordHash\":\"e02e5a9222f55842ada1fbf393ee96ea:421f9dcce6ef00a426a14ace98fd057856494bf84a3939ab8f0e399f2a309f29\",\"role\":\"employee\",\"fullName\":\"Tanvi Deshpande\",\"email\":\"tanvi.deshpande@si26.org\",\"phone\":\"+91 98201 44102\",\"employeeId\":\"EM - 22\",\"department\":\"Field Documentation\",\"designation\":\"Documentation Analyst\",\"institution\":\"Survey 2026\",\"location\":\"Pune, Maharashtra\",\"dateOfJoining\":\"2026-12-20\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"B+\",\"address\":\"\",\"emergencyContactName\":\"Administrator\",\"emergencyContactPhone\":\"+91 90000 00001\",\"bio\":\"Focuses on structured institutional records and evidence indexing across regional campuses.\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:33:33.087Z\",\"updatedAt\":\"2026-12-20T15:33:33.087Z\"}"
+    "{\"id\":\"emp-1797780813087\",\"username\":\"Tanvi Deshpande\",\"passwordHash\":\"e02e5a9222f55842ada1fbf393ee96ea:421f9dcce6ef00a426a14ace98fd057856494bf84a3939ab8f0e399f2a309f29\",\"role\":\"employee\",\"fullName\":\"Tanvi Deshpande\",\"email\":\"tanvi.deshpande@si26.org\",\"phone\":\"+91 98201 44102\",\"employeeId\":\"EM - 20\",\"department\":\"Field Documentation\",\"designation\":\"Documentation Analyst\",\"institution\":\"Survey 2026\",\"location\":\"Pune, Maharashtra\",\"dateOfJoining\":\"2026-12-20\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"B+\",\"address\":\"\",\"emergencyContactName\":\"Administrator\",\"emergencyContactPhone\":\"+91 90000 00001\",\"bio\":\"Focuses on structured institutional records and evidence indexing across regional campuses.\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:33:33.087Z\",\"updatedAt\":\"2026-12-20T15:33:33.087Z\"}"
+  ],
+  [
+    "Arjun Das",
+    "EM - 21",
+    "employee",
+    "arjun.das.2",
+    "",
+    "",
+    "Operations",
+    "Employee",
+    "",
+    "4.5",
+    "{\"id\":\"emp-1798203384536\",\"username\":\"arjun.das.2\",\"passwordHash\":\"447fd6e6017dda5f3535f7c42ce0c961:d5639e2ae7b6ff6162ec7bfd2277e9a04c93ca7e89ef32499b43910512206e84\",\"role\":\"employee\",\"fullName\":\"Arjun Das\",\"email\":\"\",\"phone\":\"\",\"employeeId\":\"EM - 21\",\"department\":\"Operations\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"\",\"dateOfJoining\":\"2026-12-25\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"\",\"address\":\"\",\"emergencyContactName\":\"\",\"emergencyContactPhone\":\"\",\"bio\":\"\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-25T12:56:24.536Z\",\"updatedAt\":\"2026-12-25T12:56:24.536Z\"}"
   ],
   [
     "Pranav Kulkarni",
-    "EM - 23",
+    "EM - 22",
     "employee",
     "Pranav Kulkarni",
     "pranav.kulkarni@si26.org",
@@ -413,6 +426,6 @@
     "Visual Survey Officer",
     "",
     "4.5",
-    "{\"id\":\"emp-1797780824186\",\"username\":\"Pranav Kulkarni\",\"passwordHash\":\"cf0efed62218b142de28510d88ecd0c8:ea7bfda551b172e3f922b5f7044cacf31b3c75ae1d4121078da704bc43a15584\",\"role\":\"employee\",\"fullName\":\"Pranav Kulkarni\",\"email\":\"pranav.kulkarni@si26.org\",\"phone\":\"+91 98112 77823\",\"employeeId\":\"EM - 23\",\"department\":\"Camera Operations\",\"designation\":\"Visual Survey Officer\",\"institution\":\"Survey 2026\",\"location\":\"Nashik, Maharashtra\",\"dateOfJoining\":\"2026-12-20\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"O+\",\"address\":\"\",\"emergencyContactName\":\"Administrator\",\"emergencyContactPhone\":\"+91 90000 00001\",\"bio\":\"Specializes in standardized campus photography and lighting verification logs.\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:33:44.186Z\",\"updatedAt\":\"2026-12-20T15:33:44.186Z\"}"
+    "{\"id\":\"emp-1797780824186\",\"username\":\"Pranav Kulkarni\",\"passwordHash\":\"cf0efed62218b142de28510d88ecd0c8:ea7bfda551b172e3f922b5f7044cacf31b3c75ae1d4121078da704bc43a15584\",\"role\":\"employee\",\"fullName\":\"Pranav Kulkarni\",\"email\":\"pranav.kulkarni@si26.org\",\"phone\":\"+91 98112 77823\",\"employeeId\":\"EM - 22\",\"department\":\"Camera Operations\",\"designation\":\"Visual Survey Officer\",\"institution\":\"Survey 2026\",\"location\":\"Nashik, Maharashtra\",\"dateOfJoining\":\"2026-12-20\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"O+\",\"address\":\"\",\"emergencyContactName\":\"Administrator\",\"emergencyContactPhone\":\"+91 90000 00001\",\"bio\":\"Specializes in standardized campus photography and lighting verification logs.\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:33:44.186Z\",\"updatedAt\":\"2026-12-20T15:33:44.186Z\"}"
   ]
 ]
