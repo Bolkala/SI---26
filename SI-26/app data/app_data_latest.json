@@ -2361,7 +2361,7 @@
       "projectName": "SI - 26",
       "workName": "Survey Report",
       "status": "Submitted for Review",
-      "photoUrl": "",
+      "photoUrl": "/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_photo.jpg",
       "docsUrl": "",
       "videoUrl": "",
       "redFlag": false,
@@ -2391,12 +2391,13 @@
         "scholarshipStatus": "Not Applied",
         "healthIssue": "None",
         "careerGoal": "Engineering",
-        "surveyRemarks": "Regular attendance and active in science club."
+        "surveyRemarks": "Regular attendance and active in science club.",
+        "documentsJson": "{\"aadhar\":[\"/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_aadhar_1.jpg\"],\"marksheet\":[\"/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_marksheet_1.jpg\"],\"pan\":[\"/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_pan_1.jpg\"],\"schoolCert\":[\"/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_schoolCert_1.jpg\"]}"
       },
       "createdById": "demo-admin",
       "createdByName": "Administrator",
       "createdAt": "2026-12-24T00:07:06.734Z",
-      "updatedAt": "2026-12-24T00:07:34.454Z"
+      "updatedAt": "2026-12-25T17:22:52.913Z"
     },
     {
       "recordType": "fieldRecord",
@@ -2453,7 +2454,7 @@
       "projectName": "Survey 2026",
       "workName": "Survey Report",
       "status": "Published",
-      "photoUrl": "https://google.com1FJrTTJhEHuArsGHPbS2mGKbRmWIoUc0V&sz=w1000",
+      "photoUrl": "/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_photo.jpg",
       "docsUrl": "",
       "videoUrl": "",
       "redFlag": false,
@@ -2483,12 +2484,13 @@
         "scholarshipStatus": "Not Applied",
         "healthIssue": "None",
         "careerGoal": "Engineering",
-        "surveyRemarks": "Regular attendance and active in science club."
+        "surveyRemarks": "Regular attendance and active in science club.",
+        "documentsJson": "{\"aadhar\":[\"/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_aadhar_1.jpg\"],\"marksheet\":[\"/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_marksheet_1.jpg\"],\"pan\":[\"/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_pan_1.jpg\"],\"schoolCert\":[\"/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_schoolCert_1.jpg\"]}"
       },
       "createdById": "hr-1798124481488",
       "createdByName": "Rohan Verma",
       "createdAt": "2026-12-24T15:02:37.482Z",
-      "updatedAt": "2026-12-24T15:03:10.698Z"
+      "updatedAt": "2026-12-25T17:22:52.913Z"
     },
     {
       "recordType": "fieldRecord",
@@ -2591,7 +2593,7 @@
       "projectName": "SI - 26",
       "workName": "Survey Report",
       "status": "Published",
-      "photoUrl": "https://google.com1FJrTTJhEHuArsGHPbS2mGKbRmWIoUc0V&sz=w1000",
+      "photoUrl": "/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_photo.jpg",
       "docsUrl": "",
       "videoUrl": "",
       "redFlag": false,
@@ -2621,12 +2623,13 @@
         "scholarshipStatus": "Not Applied",
         "healthIssue": "None",
         "careerGoal": "Engineering",
-        "surveyRemarks": "Regular attendance and active in science club."
+        "surveyRemarks": "Regular attendance and active in science club.",
+        "documentsJson": "{\"aadhar\":[\"/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_aadhar_1.jpg\"],\"marksheet\":[\"/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_marksheet_1.jpg\"],\"pan\":[\"/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_pan_1.jpg\"],\"schoolCert\":[\"/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_schoolCert_1.jpg\"]}"
       },
       "createdById": "demo-user-1",
       "createdByName": "Aarav Sharma",
       "createdAt": "2026-12-24T12:10:15.280Z",
-      "updatedAt": "2026-12-24T15:03:10.698Z"
+      "updatedAt": "2026-12-25T17:22:52.913Z"
     },
     {
       "recordType": "fieldRecord",
@@ -2683,7 +2686,7 @@
       "projectName": "SI - 26",
       "workName": "Admit Card Entry",
       "status": "Submitted",
-      "photoUrl": "https://google.com1FJrTTJhEHuArsGHPbS2mGKbRmWIoUc0V&sz=w1000",
+      "photoUrl": "/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_photo.jpg",
       "docsUrl": "",
       "videoUrl": "",
       "redFlag": false,
@@ -2701,12 +2704,13 @@
         "phone": "+91 9888633752",
         "email": "ananya.iyer77@example.in",
         "address": "178, Park Avenue Road, Ahmedabad, Gujarat",
-        "examCenter": "SI - 26 Main Hall, Navrangpura, Ahmedabad"
+        "examCenter": "SI - 26 Main Hall, Navrangpura, Ahmedabad",
+        "documentsJson": "{\"aadhar\":[\"/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_aadhar_1.jpg\"],\"marksheet\":[\"/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_marksheet_1.jpg\"],\"pan\":[\"/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_pan_1.jpg\"],\"schoolCert\":[\"/api/github/raw?owner=Bolkala&repo=SI---26&branch=main&path=SI-26%2Fimages%2FAarav+Kulkarni%2FAarav_Kulkarni_0001_schoolCert_1.jpg\"]}"
       },
       "createdById": "demo-admin",
       "createdByName": "Administrator",
       "createdAt": "2026-12-20T18:23:24.843Z",
-      "updatedAt": "2026-12-24T15:03:10.698Z"
+      "updatedAt": "2026-12-25T17:22:52.913Z"
     },
     {
       "recordType": "fieldRecord",
@@ -2895,5 +2899,5 @@
       "updatedAt": "2026-12-24T14:23:05.001Z"
     }
   ],
-  "updatedAt": "2026-12-25T17:22:46.345Z"
+  "updatedAt": "2026-12-25T17:22:54.525Z"
 }
