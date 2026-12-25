@@ -14,7 +14,7 @@
   ],
   [
     "Administrator",
-    "SI26-AD-001",
+    "AD - 1",
     "admin",
     "admin",
     "admin@si26.local",
@@ -23,11 +23,11 @@
     "System Administrator",
     "",
     "5",
-    "{\"id\":\"demo-admin\",\"username\":\"admin\",\"passwordHash\":\"si26admindemosalt:6b78b4875b22d8fd6509678cec250d0b54c0c339ffe0b9570a7f64a5f478cb9e\",\"role\":\"admin\",\"fullName\":\"Administrator\",\"email\":\"admin@si26.local\",\"phone\":\"+91 90000 00001\",\"employeeId\":\"SI26-AD-001\",\"department\":\"Administration\",\"designation\":\"System Administrator\",\"institution\":\"SI - 26\",\"location\":\"Headquarters\",\"dateOfJoining\":\"2024-01-01\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"O+\",\"address\":\"Headquarters Campus, Sector 1\",\"emergencyContactName\":\"Operations Desk\",\"emergencyContactPhone\":\"+91 90000 00000\",\"bio\":\"Overall system administrator managing users, password reset requests, and projects.\",\"avatarUrl\":\"\",\"rating\":5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
+    "{\"id\":\"demo-admin\",\"username\":\"admin\",\"passwordHash\":\"si26admindemosalt:6b78b4875b22d8fd6509678cec250d0b54c0c339ffe0b9570a7f64a5f478cb9e\",\"role\":\"admin\",\"fullName\":\"Administrator\",\"email\":\"admin@si26.local\",\"phone\":\"+91 90000 00001\",\"employeeId\":\"AD - 1\",\"department\":\"Administration\",\"designation\":\"System Administrator\",\"institution\":\"Survey 2026\",\"location\":\"Headquarters\",\"dateOfJoining\":\"2024-01-01\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"O+\",\"address\":\"Headquarters Campus, Sector 1\",\"emergencyContactName\":\"Operations Desk\",\"emergencyContactPhone\":\"+91 90000 00000\",\"bio\":\"Overall system administrator managing users, password reset requests, and projects.\",\"avatarUrl\":\"\",\"rating\":5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
   ],
   [
     "Rajesh Malhotra",
-    "SI26-HR-101",
+    "HR - 1",
     "hr",
     "hr 1",
     "rajesh.malhotra@si26.local",
@@ -36,11 +36,11 @@
     "Lead HR Manager",
     "",
     "4.8",
-    "{\"id\":\"demo-hr-1\",\"username\":\"hr 1\",\"passwordHash\":\"si26-demo-hr-salt-1:e6e53bc59fcdf4c8d2a3405dc23d2a5d3babd68a57069df53b0262e8850cb50d\",\"role\":\"hr\",\"fullName\":\"Rajesh Malhotra\",\"email\":\"rajesh.malhotra@si26.local\",\"phone\":\"+91 90000 10001\",\"employeeId\":\"SI26-HR-101\",\"department\":\"Human Resources\",\"designation\":\"Lead HR Manager\",\"institution\":\"SI - 26\",\"location\":\"Headquarters\",\"dateOfJoining\":\"2024-01-10\",\"dateOfBirth\":\"\",\"gender\":\"Male\",\"bloodGroup\":\"O+\",\"address\":\"Regional Office 1\",\"emergencyContactName\":\"Administration\",\"emergencyContactPhone\":\"+91 90000 00001\",\"bio\":\"Rajesh Malhotra manages team onboarding, records, and project assignments.\",\"avatarUrl\":\"\",\"rating\":4.8,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
+    "{\"id\":\"demo-hr-1\",\"username\":\"hr 1\",\"passwordHash\":\"si26-demo-hr-salt-1:e6e53bc59fcdf4c8d2a3405dc23d2a5d3babd68a57069df53b0262e8850cb50d\",\"role\":\"hr\",\"fullName\":\"Rajesh Malhotra\",\"email\":\"rajesh.malhotra@si26.local\",\"phone\":\"+91 90000 10001\",\"employeeId\":\"HR - 1\",\"department\":\"Human Resources\",\"designation\":\"Lead HR Manager\",\"institution\":\"Survey 2026\",\"location\":\"Headquarters\",\"dateOfJoining\":\"2024-01-10\",\"dateOfBirth\":\"\",\"gender\":\"Male\",\"bloodGroup\":\"O+\",\"address\":\"Regional Office 1\",\"emergencyContactName\":\"Administration\",\"emergencyContactPhone\":\"+91 90000 00001\",\"bio\":\"Rajesh Malhotra manages team onboarding, records, and project assignments.\",\"avatarUrl\":\"\",\"rating\":4.8,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
   ],
   [
     "Sunita Kapoor",
-    "SI26-HR-102",
+    "HR - 2",
     "hr",
     "hr 2",
     "sunita.kapoor@si26.local",
@@ -49,11 +49,11 @@
     "HR Manager",
     "",
     "4.7",
-    "{\"id\":\"demo-hr-2\",\"username\":\"hr 2\",\"passwordHash\":\"si26-demo-hr-salt-2:81359743744577dfc50f79533c1b8e8089703b1b66c0ba8e418916b2e6f435e2\",\"role\":\"hr\",\"fullName\":\"Sunita Kapoor\",\"email\":\"sunita.kapoor@si26.local\",\"phone\":\"+91 90000 10002\",\"employeeId\":\"SI26-HR-102\",\"department\":\"Human Resources\",\"designation\":\"HR Manager\",\"institution\":\"SI - 26\",\"location\":\"Regional Hub - North\",\"dateOfJoining\":\"2024-02-10\",\"dateOfBirth\":\"\",\"gender\":\"Female\",\"bloodGroup\":\"A+\",\"address\":\"Regional Office 2\",\"emergencyContactName\":\"Administration\",\"emergencyContactPhone\":\"+91 90000 00001\",\"bio\":\"Sunita Kapoor manages team onboarding, records, and project assignments.\",\"avatarUrl\":\"\",\"rating\":4.7,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
+    "{\"id\":\"demo-hr-2\",\"username\":\"hr 2\",\"passwordHash\":\"si26-demo-hr-salt-2:81359743744577dfc50f79533c1b8e8089703b1b66c0ba8e418916b2e6f435e2\",\"role\":\"hr\",\"fullName\":\"Sunita Kapoor\",\"email\":\"sunita.kapoor@si26.local\",\"phone\":\"+91 90000 10002\",\"employeeId\":\"HR - 2\",\"department\":\"Human Resources\",\"designation\":\"HR Manager\",\"institution\":\"Survey 2026\",\"location\":\"Regional Hub - North\",\"dateOfJoining\":\"2024-02-10\",\"dateOfBirth\":\"\",\"gender\":\"Female\",\"bloodGroup\":\"A+\",\"address\":\"Regional Office 2\",\"emergencyContactName\":\"Administration\",\"emergencyContactPhone\":\"+91 90000 00001\",\"bio\":\"Sunita Kapoor manages team onboarding, records, and project assignments.\",\"avatarUrl\":\"\",\"rating\":4.7,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
   ],
   [
     "Manoj Tiwari",
-    "SI26-HR-103",
+    "HR - 3",
     "hr",
     "hr 3",
     "manoj.tiwari@si26.local",
@@ -62,11 +62,11 @@
     "HR Manager",
     "",
     "4.6",
-    "{\"id\":\"demo-hr-3\",\"username\":\"hr 3\",\"passwordHash\":\"si26-demo-hr-salt-3:02d69b58704117c08ef5aa536397dbdf6ef6d9999e796d101d91cf03901154cf\",\"role\":\"hr\",\"fullName\":\"Manoj Tiwari\",\"email\":\"manoj.tiwari@si26.local\",\"phone\":\"+91 90000 10003\",\"employeeId\":\"SI26-HR-103\",\"department\":\"Human Resources\",\"designation\":\"HR Manager\",\"institution\":\"SI - 26\",\"location\":\"Regional Hub - South\",\"dateOfJoining\":\"2024-03-10\",\"dateOfBirth\":\"\",\"gender\":\"Male\",\"bloodGroup\":\"B+\",\"address\":\"Regional Office 3\",\"emergencyContactName\":\"Administration\",\"emergencyContactPhone\":\"+91 90000 00001\",\"bio\":\"Manoj Tiwari manages team onboarding, records, and project assignments.\",\"avatarUrl\":\"\",\"rating\":4.6,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
+    "{\"id\":\"demo-hr-3\",\"username\":\"hr 3\",\"passwordHash\":\"si26-demo-hr-salt-3:02d69b58704117c08ef5aa536397dbdf6ef6d9999e796d101d91cf03901154cf\",\"role\":\"hr\",\"fullName\":\"Manoj Tiwari\",\"email\":\"manoj.tiwari@si26.local\",\"phone\":\"+91 90000 10003\",\"employeeId\":\"HR - 3\",\"department\":\"Human Resources\",\"designation\":\"HR Manager\",\"institution\":\"Survey 2026\",\"location\":\"Regional Hub - South\",\"dateOfJoining\":\"2024-03-10\",\"dateOfBirth\":\"\",\"gender\":\"Male\",\"bloodGroup\":\"B+\",\"address\":\"Regional Office 3\",\"emergencyContactName\":\"Administration\",\"emergencyContactPhone\":\"+91 90000 00001\",\"bio\":\"Manoj Tiwari manages team onboarding, records, and project assignments.\",\"avatarUrl\":\"\",\"rating\":4.6,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
   ],
   [
     "Neha Saxena",
-    "SI26-HR-104",
+    "HR - 4",
     "hr",
     "hr 4",
     "neha.saxena@si26.local",
@@ -75,11 +75,11 @@
     "HR Manager",
     "",
     "4.9",
-    "{\"id\":\"demo-hr-4\",\"username\":\"hr 4\",\"passwordHash\":\"si26-demo-hr-salt-4:f4db147732b0d914705fdf72212506a1d64805e15dd6ae06a252509474a306cc\",\"role\":\"hr\",\"fullName\":\"Neha Saxena\",\"email\":\"neha.saxena@si26.local\",\"phone\":\"+91 90000 10004\",\"employeeId\":\"SI26-HR-104\",\"department\":\"Human Resources\",\"designation\":\"HR Manager\",\"institution\":\"SI - 26\",\"location\":\"Operations Center\",\"dateOfJoining\":\"2024-04-10\",\"dateOfBirth\":\"\",\"gender\":\"Female\",\"bloodGroup\":\"AB+\",\"address\":\"Regional Office 4\",\"emergencyContactName\":\"Administration\",\"emergencyContactPhone\":\"+91 90000 00001\",\"bio\":\"Neha Saxena manages team onboarding, records, and project assignments.\",\"avatarUrl\":\"\",\"rating\":4.9,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
+    "{\"id\":\"demo-hr-4\",\"username\":\"hr 4\",\"passwordHash\":\"si26-demo-hr-salt-4:f4db147732b0d914705fdf72212506a1d64805e15dd6ae06a252509474a306cc\",\"role\":\"hr\",\"fullName\":\"Neha Saxena\",\"email\":\"neha.saxena@si26.local\",\"phone\":\"+91 90000 10004\",\"employeeId\":\"HR - 4\",\"department\":\"Human Resources\",\"designation\":\"HR Manager\",\"institution\":\"Survey 2026\",\"location\":\"Operations Center\",\"dateOfJoining\":\"2024-04-10\",\"dateOfBirth\":\"\",\"gender\":\"Female\",\"bloodGroup\":\"AB+\",\"address\":\"Regional Office 4\",\"emergencyContactName\":\"Administration\",\"emergencyContactPhone\":\"+91 90000 00001\",\"bio\":\"Neha Saxena manages team onboarding, records, and project assignments.\",\"avatarUrl\":\"\",\"rating\":4.9,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
   ],
   [
     "Adam",
-    "SI26-HR-042",
+    "HR - 5",
     "hr",
     "manish",
     "manish@si26.org",
@@ -88,37 +88,63 @@
     "HR Associate",
     "",
     "4.5",
-    "{\"id\":\"usr-1797968105829\",\"username\":\"manish\",\"passwordHash\":\"85470741dda28b17a9ab9dce4c7eeb5ae0740018a3e5f9e3d15ff9a13a612b96\",\"role\":\"hr\",\"fullName\":\"Adam\",\"email\":\"manish@si26.org\",\"phone\":\"\",\"employeeId\":\"SI26-HR-042\",\"department\":\"HR Operations\",\"designation\":\"HR Associate\",\"institution\":\"SI - 26 Workspace\",\"location\":\"India\",\"dateOfJoining\":\"\",\"dateOfBirth\":\"\",\"gender\":\"Unspecified\",\"bloodGroup\":\"\",\"address\":\"\",\"emergencyContactName\":\"\",\"emergencyContactPhone\":\"\",\"bio\":\"\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-22T19:35:05.829Z\",\"updatedAt\":\"2026-12-22T19:53:45.133Z\"}"
+    "{\"id\":\"usr-1797968105829\",\"username\":\"manish\",\"passwordHash\":\"85470741dda28b17a9ab9dce4c7eeb5ae0740018a3e5f9e3d15ff9a13a612b96\",\"role\":\"hr\",\"fullName\":\"Adam\",\"email\":\"manish@si26.org\",\"phone\":\"\",\"employeeId\":\"HR - 5\",\"department\":\"HR Operations\",\"designation\":\"HR Associate\",\"institution\":\"SI - 26 Workspace\",\"location\":\"India\",\"dateOfJoining\":\"\",\"dateOfBirth\":\"\",\"gender\":\"Unspecified\",\"bloodGroup\":\"\",\"address\":\"\",\"emergencyContactName\":\"\",\"emergencyContactPhone\":\"\",\"bio\":\"\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-22T19:35:05.829Z\",\"updatedAt\":\"2026-12-22T20:12:37.841Z\"}"
   ],
   [
-    "Tanvi Deshpande",
-    "SI26-EM-216",
-    "employee",
-    "Tanvi Deshpande",
-    "tanvi.deshpande@si26.org",
-    "+91 98201 44102",
-    "Field Documentation",
-    "Documentation Analyst",
+    "Rohan Verma",
+    "HR - 6",
+    "hr",
+    "rohan.verma",
+    "",
+    "",
+    "Human Resources",
+    "HR",
     "",
     "4.5",
-    "{\"id\":\"emp-1797780813087\",\"username\":\"Tanvi Deshpande\",\"passwordHash\":\"e02e5a9222f55842ada1fbf393ee96ea:421f9dcce6ef00a426a14ace98fd057856494bf84a3939ab8f0e399f2a309f29\",\"role\":\"employee\",\"fullName\":\"Tanvi Deshpande\",\"email\":\"tanvi.deshpande@si26.org\",\"phone\":\"+91 98201 44102\",\"employeeId\":\"SI26-EM-216\",\"department\":\"Field Documentation\",\"designation\":\"Documentation Analyst\",\"institution\":\"SI - 26\",\"location\":\"Pune, Maharashtra\",\"dateOfJoining\":\"2026-12-20\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"B+\",\"address\":\"\",\"emergencyContactName\":\"Administrator\",\"emergencyContactPhone\":\"+91 90000 00001\",\"bio\":\"Focuses on structured institutional records and evidence indexing across regional campuses.\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:33:33.087Z\",\"updatedAt\":\"2026-12-20T15:33:33.087Z\"}"
+    "{\"id\":\"hr-1798124481488\",\"username\":\"rohan.verma\",\"passwordHash\":\"4ae8841c3d3bd1a4d8b5692e8155598b:67c34d6e2feb729deb3d2a6f7a81e6d7ff129a7ac2c1182cfc819f290cef7c25\",\"role\":\"hr\",\"fullName\":\"Rohan Verma\",\"email\":\"\",\"phone\":\"\",\"employeeId\":\"HR - 6\",\"department\":\"Human Resources\",\"designation\":\"HR\",\"institution\":\"Survey 2026\",\"location\":\"\",\"dateOfJoining\":\"2026-12-24\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"\",\"address\":\"\",\"emergencyContactName\":\"\",\"emergencyContactPhone\":\"\",\"bio\":\"\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-24T15:01:21.487Z\",\"updatedAt\":\"2026-12-24T15:01:21.487Z\"}"
   ],
   [
-    "Pranav Kulkarni",
-    "SI26-EM-217",
-    "employee",
-    "Pranav Kulkarni",
-    "pranav.kulkarni@si26.org",
-    "+91 98112 77823",
-    "Camera Operations",
-    "Visual Survey Officer",
+    "Mithun",
+    "HR - 7",
+    "hr",
+    "mithun",
+    "",
+    "",
+    "Human Resources",
+    "HR",
     "",
     "4.5",
-    "{\"id\":\"emp-1797780824186\",\"username\":\"Pranav Kulkarni\",\"passwordHash\":\"cf0efed62218b142de28510d88ecd0c8:ea7bfda551b172e3f922b5f7044cacf31b3c75ae1d4121078da704bc43a15584\",\"role\":\"employee\",\"fullName\":\"Pranav Kulkarni\",\"email\":\"pranav.kulkarni@si26.org\",\"phone\":\"+91 98112 77823\",\"employeeId\":\"SI26-EM-217\",\"department\":\"Camera Operations\",\"designation\":\"Visual Survey Officer\",\"institution\":\"SI - 26\",\"location\":\"Nashik, Maharashtra\",\"dateOfJoining\":\"2026-12-20\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"O+\",\"address\":\"\",\"emergencyContactName\":\"Administrator\",\"emergencyContactPhone\":\"+91 90000 00001\",\"bio\":\"Specializes in standardized campus photography and lighting verification logs.\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:33:44.186Z\",\"updatedAt\":\"2026-12-20T15:33:44.186Z\"}"
+    "{\"id\":\"hr-1798134862054\",\"username\":\"mithun\",\"passwordHash\":\"06a395ea2e14b690c6f3c4f25a7a9606:0be13bc5bec0cc3523d76578337f438dafc37933120e0c21ca8d8586eab610e9\",\"role\":\"hr\",\"fullName\":\"Mithun\",\"email\":\"\",\"phone\":\"\",\"employeeId\":\"HR - 7\",\"department\":\"Human Resources\",\"designation\":\"HR\",\"institution\":\"Survey 2026\",\"location\":\"\",\"dateOfJoining\":\"2026-12-24\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"\",\"address\":\"\",\"emergencyContactName\":\"\",\"emergencyContactPhone\":\"\",\"bio\":\"\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-24T17:54:22.032Z\",\"updatedAt\":\"2026-12-24T17:54:22.032Z\"}"
+  ],
+  [
+    "Rahul Gupta",
+    "HR - 8",
+    "hr",
+    "rahul.gupta",
+    "",
+    "",
+    "Human Resources",
+    "HR",
+    "",
+    "4.5",
+    "{\"id\":\"hr-1798191190407\",\"username\":\"rahul.gupta\",\"passwordHash\":\"e6662604fb44b464cad57a8a79c16544:acd127d73be5a482d06e53112b2659890bda15ff5351829aa352d150d4e019df\",\"role\":\"hr\",\"fullName\":\"Rahul Gupta\",\"email\":\"\",\"phone\":\"\",\"employeeId\":\"HR - 8\",\"department\":\"Human Resources\",\"designation\":\"HR\",\"institution\":\"Survey 2026\",\"location\":\"\",\"dateOfJoining\":\"2026-12-25\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"\",\"address\":\"\",\"emergencyContactName\":\"\",\"emergencyContactPhone\":\"\",\"bio\":\"\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-25T09:33:10.406Z\",\"updatedAt\":\"2026-12-25T09:33:10.406Z\"}"
+  ],
+  [
+    "Pooja Deshmukh",
+    "HR - 9",
+    "hr",
+    "pooja.deshmukh",
+    "",
+    "",
+    "Human Resources",
+    "HR",
+    "",
+    "4.5",
+    "{\"id\":\"hr-1798199669729\",\"username\":\"pooja.deshmukh\",\"passwordHash\":\"85150aa97deabc1ba1ead7effd72f48e:c7775b1649efb20e7170606b8ea7aca892f53a46ba4ccfa7357ee2188371df17\",\"role\":\"hr\",\"fullName\":\"Pooja Deshmukh\",\"email\":\"\",\"phone\":\"\",\"employeeId\":\"HR - 9\",\"department\":\"Human Resources\",\"designation\":\"HR\",\"institution\":\"Survey 2026\",\"location\":\"\",\"dateOfJoining\":\"2026-12-25\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"\",\"address\":\"\",\"emergencyContactName\":\"\",\"emergencyContactPhone\":\"\",\"bio\":\"\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-25T11:54:29.729Z\",\"updatedAt\":\"2026-12-25T11:54:29.729Z\"}"
   ],
   [
     "Aarav Sharma",
-    "SI26-EM-201",
+    "EM - 1",
     "employee",
     "Aarav Sharma",
     "aarav.sharma@si26.local",
@@ -127,11 +153,11 @@
     "Employee",
     "",
     "4.8",
-    "{\"id\":\"demo-user-1\",\"username\":\"Aarav Sharma\",\"passwordHash\":\"si26-demo-user-salt-1:282b0b0985b76613366e5a4194ad83ca25e7cf464e4c69bdc8ea04c2ad905525\",\"role\":\"employee\",\"fullName\":\"Aarav Sharma\",\"email\":\"aarav.sharma@si26.local\",\"phone\":\"+91 90000 20001\",\"employeeId\":\"SI26-EM-201\",\"department\":\"Field Operations\",\"designation\":\"Employee\",\"institution\":\"SI - 26\",\"location\":\"North Zone\",\"dateOfJoining\":\"2025-01-01\",\"dateOfBirth\":\"\",\"gender\":\"Male\",\"bloodGroup\":\"A+\",\"address\":\"North Zone Field Unit 1\",\"emergencyContactName\":\"Rajesh Malhotra\",\"emergencyContactPhone\":\"+91 90000 10001\",\"bio\":\"Aarav Sharma works in Field Operations (North Zone).\",\"avatarUrl\":\"\",\"rating\":4.8,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
+    "{\"id\":\"demo-user-1\",\"username\":\"Aarav Sharma\",\"passwordHash\":\"si26-demo-user-salt-1:282b0b0985b76613366e5a4194ad83ca25e7cf464e4c69bdc8ea04c2ad905525\",\"role\":\"employee\",\"fullName\":\"Aarav Sharma\",\"email\":\"aarav.sharma@si26.local\",\"phone\":\"+91 90000 20001\",\"employeeId\":\"EM - 1\",\"department\":\"Field Operations\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"North Zone\",\"dateOfJoining\":\"2025-01-01\",\"dateOfBirth\":\"\",\"gender\":\"Male\",\"bloodGroup\":\"A+\",\"address\":\"North Zone Field Unit 1\",\"emergencyContactName\":\"Rajesh Malhotra\",\"emergencyContactPhone\":\"+91 90000 10001\",\"bio\":\"Aarav Sharma works in Field Operations (North Zone).\",\"avatarUrl\":\"\",\"rating\":4.8,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
   ],
   [
     "Ananya Verma",
-    "SI26-EM-202",
+    "EM - 2",
     "employee",
     "Ananya Verma",
     "ananya.verma@si26.local",
@@ -140,11 +166,11 @@
     "Employee",
     "",
     "4.6",
-    "{\"id\":\"demo-user-2\",\"username\":\"Ananya Verma\",\"passwordHash\":\"si26-demo-user-salt-2:96884cb15e795faaf2b52b0a462c258eee07403eb2afb8cc81feb582fd8a83c6\",\"role\":\"employee\",\"fullName\":\"Ananya Verma\",\"email\":\"ananya.verma@si26.local\",\"phone\":\"+91 90000 20002\",\"employeeId\":\"SI26-EM-202\",\"department\":\"Documentation\",\"designation\":\"Employee\",\"institution\":\"SI - 26\",\"location\":\"Central Office\",\"dateOfJoining\":\"2025-02-01\",\"dateOfBirth\":\"\",\"gender\":\"Female\",\"bloodGroup\":\"B+\",\"address\":\"Central Office Field Unit 2\",\"emergencyContactName\":\"Sunita Kapoor\",\"emergencyContactPhone\":\"+91 90000 10002\",\"bio\":\"Ananya Verma works in Documentation (Central Office).\",\"avatarUrl\":\"\",\"rating\":4.6,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
+    "{\"id\":\"demo-user-2\",\"username\":\"Ananya Verma\",\"passwordHash\":\"si26-demo-user-salt-2:96884cb15e795faaf2b52b0a462c258eee07403eb2afb8cc81feb582fd8a83c6\",\"role\":\"employee\",\"fullName\":\"Ananya Verma\",\"email\":\"ananya.verma@si26.local\",\"phone\":\"+91 90000 20002\",\"employeeId\":\"EM - 2\",\"department\":\"Documentation\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"Central Office\",\"dateOfJoining\":\"2025-02-01\",\"dateOfBirth\":\"\",\"gender\":\"Female\",\"bloodGroup\":\"B+\",\"address\":\"Central Office Field Unit 2\",\"emergencyContactName\":\"Sunita Kapoor\",\"emergencyContactPhone\":\"+91 90000 10002\",\"bio\":\"Ananya Verma works in Documentation (Central Office).\",\"avatarUrl\":\"\",\"rating\":4.6,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
   ],
   [
     "Rohan Kulkarni",
-    "SI26-EM-203",
+    "EM - 3",
     "employee",
     "Rohan Kulkarni",
     "rohan.kulkarni@si26.local",
@@ -153,11 +179,11 @@
     "Employee",
     "",
     "4.9",
-    "{\"id\":\"demo-user-3\",\"username\":\"Rohan Kulkarni\",\"passwordHash\":\"si26-demo-user-salt-3:14de3d67801677e7b636d3efbdd391d4898c7e5aaf100c246f4e94002befb562\",\"role\":\"employee\",\"fullName\":\"Rohan Kulkarni\",\"email\":\"rohan.kulkarni@si26.local\",\"phone\":\"+91 90000 20003\",\"employeeId\":\"SI26-EM-203\",\"department\":\"Surveys\",\"designation\":\"Employee\",\"institution\":\"SI - 26\",\"location\":\"South Zone\",\"dateOfJoining\":\"2025-03-01\",\"dateOfBirth\":\"\",\"gender\":\"Male\",\"bloodGroup\":\"AB+\",\"address\":\"South Zone Field Unit 3\",\"emergencyContactName\":\"Manoj Tiwari\",\"emergencyContactPhone\":\"+91 90000 10003\",\"bio\":\"Rohan Kulkarni works in Surveys (South Zone).\",\"avatarUrl\":\"\",\"rating\":4.9,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
+    "{\"id\":\"demo-user-3\",\"username\":\"Rohan Kulkarni\",\"passwordHash\":\"si26-demo-user-salt-3:14de3d67801677e7b636d3efbdd391d4898c7e5aaf100c246f4e94002befb562\",\"role\":\"employee\",\"fullName\":\"Rohan Kulkarni\",\"email\":\"rohan.kulkarni@si26.local\",\"phone\":\"+91 90000 20003\",\"employeeId\":\"EM - 3\",\"department\":\"Surveys\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"South Zone\",\"dateOfJoining\":\"2025-03-01\",\"dateOfBirth\":\"\",\"gender\":\"Male\",\"bloodGroup\":\"AB+\",\"address\":\"South Zone Field Unit 3\",\"emergencyContactName\":\"Manoj Tiwari\",\"emergencyContactPhone\":\"+91 90000 10003\",\"bio\":\"Rohan Kulkarni works in Surveys (South Zone).\",\"avatarUrl\":\"\",\"rating\":4.9,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
   ],
   [
     "Priya Nair",
-    "SI26-EM-204",
+    "EM - 4",
     "employee",
     "Priya Nair",
     "priya.nair@si26.local",
@@ -166,11 +192,11 @@
     "Employee",
     "",
     "4.5",
-    "{\"id\":\"demo-user-4\",\"username\":\"Priya Nair\",\"passwordHash\":\"si26-demo-user-salt-4:528fa6b1b4f7971a55cd6852045097e2c4ac6f869d9ba3425c2b636bab498a72\",\"role\":\"employee\",\"fullName\":\"Priya Nair\",\"email\":\"priya.nair@si26.local\",\"phone\":\"+91 90000 20004\",\"employeeId\":\"SI26-EM-204\",\"department\":\"Institution Relations\",\"designation\":\"Employee\",\"institution\":\"SI - 26\",\"location\":\"East Zone\",\"dateOfJoining\":\"2025-04-01\",\"dateOfBirth\":\"\",\"gender\":\"Female\",\"bloodGroup\":\"O-\",\"address\":\"East Zone Field Unit 4\",\"emergencyContactName\":\"Neha Saxena\",\"emergencyContactPhone\":\"+91 90000 10004\",\"bio\":\"Priya Nair works in Institution Relations (East Zone).\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
+    "{\"id\":\"demo-user-4\",\"username\":\"Priya Nair\",\"passwordHash\":\"si26-demo-user-salt-4:528fa6b1b4f7971a55cd6852045097e2c4ac6f869d9ba3425c2b636bab498a72\",\"role\":\"employee\",\"fullName\":\"Priya Nair\",\"email\":\"priya.nair@si26.local\",\"phone\":\"+91 90000 20004\",\"employeeId\":\"EM - 4\",\"department\":\"Institution Relations\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"East Zone\",\"dateOfJoining\":\"2025-04-01\",\"dateOfBirth\":\"\",\"gender\":\"Female\",\"bloodGroup\":\"O-\",\"address\":\"East Zone Field Unit 4\",\"emergencyContactName\":\"Neha Saxena\",\"emergencyContactPhone\":\"+91 90000 10004\",\"bio\":\"Priya Nair works in Institution Relations (East Zone).\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
   ],
   [
     "Vikram Singh",
-    "SI26-EM-205",
+    "EM - 5",
     "employee",
     "Vikram Singh",
     "vikram.singh@si26.local",
@@ -179,11 +205,11 @@
     "Employee",
     "",
     "4.7",
-    "{\"id\":\"demo-user-5\",\"username\":\"Vikram Singh\",\"passwordHash\":\"si26-demo-user-salt-5:797385ce1a9232f5d9691ac9fc5a8912773849005c594f2c6034c3921b473283\",\"role\":\"employee\",\"fullName\":\"Vikram Singh\",\"email\":\"vikram.singh@si26.local\",\"phone\":\"+91 90000 20005\",\"employeeId\":\"SI26-EM-205\",\"department\":\"Quality Review\",\"designation\":\"Employee\",\"institution\":\"SI - 26\",\"location\":\"West Zone\",\"dateOfJoining\":\"2025-05-01\",\"dateOfBirth\":\"\",\"gender\":\"Male\",\"bloodGroup\":\"A-\",\"address\":\"West Zone Field Unit 5\",\"emergencyContactName\":\"Rajesh Malhotra\",\"emergencyContactPhone\":\"+91 90000 10001\",\"bio\":\"Vikram Singh works in Quality Review (West Zone).\",\"avatarUrl\":\"\",\"rating\":4.7,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
+    "{\"id\":\"demo-user-5\",\"username\":\"Vikram Singh\",\"passwordHash\":\"si26-demo-user-salt-5:797385ce1a9232f5d9691ac9fc5a8912773849005c594f2c6034c3921b473283\",\"role\":\"employee\",\"fullName\":\"Vikram Singh\",\"email\":\"vikram.singh@si26.local\",\"phone\":\"+91 90000 20005\",\"employeeId\":\"EM - 5\",\"department\":\"Quality Review\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"West Zone\",\"dateOfJoining\":\"2025-05-01\",\"dateOfBirth\":\"\",\"gender\":\"Male\",\"bloodGroup\":\"A-\",\"address\":\"West Zone Field Unit 5\",\"emergencyContactName\":\"Rajesh Malhotra\",\"emergencyContactPhone\":\"+91 90000 10001\",\"bio\":\"Vikram Singh works in Quality Review (West Zone).\",\"avatarUrl\":\"\",\"rating\":4.7,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
   ],
   [
     "Meera Iyer",
-    "SI26-EM-206",
+    "EM - 6",
     "employee",
     "Meera Iyer",
     "meera.iyer@si26.local",
@@ -192,11 +218,11 @@
     "Employee",
     "",
     "4.4",
-    "{\"id\":\"demo-user-6\",\"username\":\"Meera Iyer\",\"passwordHash\":\"si26-demo-user-salt-6:1364ab78de2dcbabd16c37f84bb418e258aefc8f920629e040a07dbff2565e4f\",\"role\":\"employee\",\"fullName\":\"Meera Iyer\",\"email\":\"meera.iyer@si26.local\",\"phone\":\"+91 90000 20006\",\"employeeId\":\"SI26-EM-206\",\"department\":\"Field Operations\",\"designation\":\"Employee\",\"institution\":\"SI - 26\",\"location\":\"North Zone\",\"dateOfJoining\":\"2025-06-01\",\"dateOfBirth\":\"\",\"gender\":\"Female\",\"bloodGroup\":\"B-\",\"address\":\"North Zone Field Unit 6\",\"emergencyContactName\":\"Sunita Kapoor\",\"emergencyContactPhone\":\"+91 90000 10002\",\"bio\":\"Meera Iyer works in Field Operations (North Zone).\",\"avatarUrl\":\"\",\"rating\":4.4,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
+    "{\"id\":\"demo-user-6\",\"username\":\"Meera Iyer\",\"passwordHash\":\"si26-demo-user-salt-6:1364ab78de2dcbabd16c37f84bb418e258aefc8f920629e040a07dbff2565e4f\",\"role\":\"employee\",\"fullName\":\"Meera Iyer\",\"email\":\"meera.iyer@si26.local\",\"phone\":\"+91 90000 20006\",\"employeeId\":\"EM - 6\",\"department\":\"Field Operations\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"North Zone\",\"dateOfJoining\":\"2025-06-01\",\"dateOfBirth\":\"\",\"gender\":\"Female\",\"bloodGroup\":\"B-\",\"address\":\"North Zone Field Unit 6\",\"emergencyContactName\":\"Sunita Kapoor\",\"emergencyContactPhone\":\"+91 90000 10002\",\"bio\":\"Meera Iyer works in Field Operations (North Zone).\",\"avatarUrl\":\"\",\"rating\":4.4,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
   ],
   [
     "Arjun Patel",
-    "SI26-EM-207",
+    "EM - 7",
     "employee",
     "Arjun Patel",
     "arjun.patel@si26.local",
@@ -205,11 +231,11 @@
     "Employee",
     "",
     "4.6",
-    "{\"id\":\"demo-user-7\",\"username\":\"Arjun Patel\",\"passwordHash\":\"si26-demo-user-salt-7:2010311b5a0174a67fb19b7da39573c65dfe4fd504ccf72d4daf3cb3e75a92f4\",\"role\":\"employee\",\"fullName\":\"Arjun Patel\",\"email\":\"arjun.patel@si26.local\",\"phone\":\"+91 90000 20007\",\"employeeId\":\"SI26-EM-207\",\"department\":\"Documentation\",\"designation\":\"Employee\",\"institution\":\"SI - 26\",\"location\":\"Central Office\",\"dateOfJoining\":\"2025-07-01\",\"dateOfBirth\":\"\",\"gender\":\"Male\",\"bloodGroup\":\"AB-\",\"address\":\"Central Office Field Unit 7\",\"emergencyContactName\":\"Manoj Tiwari\",\"emergencyContactPhone\":\"+91 90000 10003\",\"bio\":\"Arjun Patel works in Documentation (Central Office).\",\"avatarUrl\":\"\",\"rating\":4.6,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
+    "{\"id\":\"demo-user-7\",\"username\":\"Arjun Patel\",\"passwordHash\":\"si26-demo-user-salt-7:2010311b5a0174a67fb19b7da39573c65dfe4fd504ccf72d4daf3cb3e75a92f4\",\"role\":\"employee\",\"fullName\":\"Arjun Patel\",\"email\":\"arjun.patel@si26.local\",\"phone\":\"+91 90000 20007\",\"employeeId\":\"EM - 7\",\"department\":\"Documentation\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"Central Office\",\"dateOfJoining\":\"2025-07-01\",\"dateOfBirth\":\"\",\"gender\":\"Male\",\"bloodGroup\":\"AB-\",\"address\":\"Central Office Field Unit 7\",\"emergencyContactName\":\"Manoj Tiwari\",\"emergencyContactPhone\":\"+91 90000 10003\",\"bio\":\"Arjun Patel works in Documentation (Central Office).\",\"avatarUrl\":\"\",\"rating\":4.6,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
   ],
   [
     "Kavya Reddy",
-    "SI26-EM-208",
+    "EM - 8",
     "employee",
     "Kavya Reddy",
     "kavya.reddy@si26.local",
@@ -218,11 +244,11 @@
     "Employee",
     "",
     "4.8",
-    "{\"id\":\"demo-user-8\",\"username\":\"Kavya Reddy\",\"passwordHash\":\"si26-demo-user-salt-8:e4f61bd6340173524df86be42963b07d8b28d1ff268bc8a374dedf216e3df113\",\"role\":\"employee\",\"fullName\":\"Kavya Reddy\",\"email\":\"kavya.reddy@si26.local\",\"phone\":\"+91 90000 20008\",\"employeeId\":\"SI26-EM-208\",\"department\":\"Surveys\",\"designation\":\"Employee\",\"institution\":\"SI - 26\",\"location\":\"South Zone\",\"dateOfJoining\":\"2025-08-01\",\"dateOfBirth\":\"\",\"gender\":\"Female\",\"bloodGroup\":\"O+\",\"address\":\"South Zone Field Unit 8\",\"emergencyContactName\":\"Neha Saxena\",\"emergencyContactPhone\":\"+91 90000 10004\",\"bio\":\"Kavya Reddy works in Surveys (South Zone).\",\"avatarUrl\":\"\",\"rating\":4.8,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
+    "{\"id\":\"demo-user-8\",\"username\":\"Kavya Reddy\",\"passwordHash\":\"si26-demo-user-salt-8:e4f61bd6340173524df86be42963b07d8b28d1ff268bc8a374dedf216e3df113\",\"role\":\"employee\",\"fullName\":\"Kavya Reddy\",\"email\":\"kavya.reddy@si26.local\",\"phone\":\"+91 90000 20008\",\"employeeId\":\"EM - 8\",\"department\":\"Surveys\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"South Zone\",\"dateOfJoining\":\"2025-08-01\",\"dateOfBirth\":\"\",\"gender\":\"Female\",\"bloodGroup\":\"O+\",\"address\":\"South Zone Field Unit 8\",\"emergencyContactName\":\"Neha Saxena\",\"emergencyContactPhone\":\"+91 90000 10004\",\"bio\":\"Kavya Reddy works in Surveys (South Zone).\",\"avatarUrl\":\"\",\"rating\":4.8,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
   ],
   [
     "Siddharth Joshi",
-    "SI26-EM-209",
+    "EM - 9",
     "employee",
     "Siddharth Joshi",
     "siddharth.joshi@si26.local",
@@ -231,11 +257,11 @@
     "Employee",
     "",
     "4.3",
-    "{\"id\":\"demo-user-9\",\"username\":\"Siddharth Joshi\",\"passwordHash\":\"si26-demo-user-salt-9:477c18d2c2c7b3191a94629c36e08b259d56d66ed041ca8abcba8f506467947c\",\"role\":\"employee\",\"fullName\":\"Siddharth Joshi\",\"email\":\"siddharth.joshi@si26.local\",\"phone\":\"+91 90000 20009\",\"employeeId\":\"SI26-EM-209\",\"department\":\"Institution Relations\",\"designation\":\"Employee\",\"institution\":\"SI - 26\",\"location\":\"East Zone\",\"dateOfJoining\":\"2025-09-01\",\"dateOfBirth\":\"\",\"gender\":\"Male\",\"bloodGroup\":\"A+\",\"address\":\"East Zone Field Unit 9\",\"emergencyContactName\":\"Rajesh Malhotra\",\"emergencyContactPhone\":\"+91 90000 10001\",\"bio\":\"Siddharth Joshi works in Institution Relations (East Zone).\",\"avatarUrl\":\"\",\"rating\":4.3,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
+    "{\"id\":\"demo-user-9\",\"username\":\"Siddharth Joshi\",\"passwordHash\":\"si26-demo-user-salt-9:477c18d2c2c7b3191a94629c36e08b259d56d66ed041ca8abcba8f506467947c\",\"role\":\"employee\",\"fullName\":\"Siddharth Joshi\",\"email\":\"siddharth.joshi@si26.local\",\"phone\":\"+91 90000 20009\",\"employeeId\":\"EM - 9\",\"department\":\"Institution Relations\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"East Zone\",\"dateOfJoining\":\"2025-09-01\",\"dateOfBirth\":\"\",\"gender\":\"Male\",\"bloodGroup\":\"A+\",\"address\":\"East Zone Field Unit 9\",\"emergencyContactName\":\"Rajesh Malhotra\",\"emergencyContactPhone\":\"+91 90000 10001\",\"bio\":\"Siddharth Joshi works in Institution Relations (East Zone).\",\"avatarUrl\":\"\",\"rating\":4.3,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
   ],
   [
     "Divya Menon",
-    "SI26-EM-210",
+    "EM - 10",
     "employee",
     "Divya Menon",
     "divya.menon@si26.local",
@@ -244,11 +270,11 @@
     "Employee",
     "",
     "4.7",
-    "{\"id\":\"demo-user-10\",\"username\":\"Divya Menon\",\"passwordHash\":\"si26-demo-user-salt-10:8da31c6457ce8fa7516070886875fe8837baad0d523a3668e51bddc5b5d56aff\",\"role\":\"employee\",\"fullName\":\"Divya Menon\",\"email\":\"divya.menon@si26.local\",\"phone\":\"+91 90000 20010\",\"employeeId\":\"SI26-EM-210\",\"department\":\"Quality Review\",\"designation\":\"Employee\",\"institution\":\"SI - 26\",\"location\":\"West Zone\",\"dateOfJoining\":\"2025-10-01\",\"dateOfBirth\":\"\",\"gender\":\"Female\",\"bloodGroup\":\"B+\",\"address\":\"West Zone Field Unit 10\",\"emergencyContactName\":\"Sunita Kapoor\",\"emergencyContactPhone\":\"+91 90000 10002\",\"bio\":\"Divya Menon works in Quality Review (West Zone).\",\"avatarUrl\":\"\",\"rating\":4.7,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
+    "{\"id\":\"demo-user-10\",\"username\":\"Divya Menon\",\"passwordHash\":\"si26-demo-user-salt-10:8da31c6457ce8fa7516070886875fe8837baad0d523a3668e51bddc5b5d56aff\",\"role\":\"employee\",\"fullName\":\"Divya Menon\",\"email\":\"divya.menon@si26.local\",\"phone\":\"+91 90000 20010\",\"employeeId\":\"EM - 10\",\"department\":\"Quality Review\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"West Zone\",\"dateOfJoining\":\"2025-10-01\",\"dateOfBirth\":\"\",\"gender\":\"Female\",\"bloodGroup\":\"B+\",\"address\":\"West Zone Field Unit 10\",\"emergencyContactName\":\"Sunita Kapoor\",\"emergencyContactPhone\":\"+91 90000 10002\",\"bio\":\"Divya Menon works in Quality Review (West Zone).\",\"avatarUrl\":\"\",\"rating\":4.7,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
   ],
   [
     "Aditya Chatterjee",
-    "SI26-EM-211",
+    "EM - 11",
     "employee",
     "Aditya Chatterjee",
     "aditya.chatterjee@si26.local",
@@ -257,11 +283,11 @@
     "Employee",
     "",
     "4.5",
-    "{\"id\":\"demo-user-11\",\"username\":\"Aditya Chatterjee\",\"passwordHash\":\"si26-demo-user-salt-11:226a027b74d898cbc2b75c02ec89789f65179c9e196a05e2254e473ab03ec4a1\",\"role\":\"employee\",\"fullName\":\"Aditya Chatterjee\",\"email\":\"aditya.chatterjee@si26.local\",\"phone\":\"+91 90000 20011\",\"employeeId\":\"SI26-EM-211\",\"department\":\"Field Operations\",\"designation\":\"Employee\",\"institution\":\"SI - 26\",\"location\":\"North Zone\",\"dateOfJoining\":\"2025-11-01\",\"dateOfBirth\":\"\",\"gender\":\"Male\",\"bloodGroup\":\"AB+\",\"address\":\"North Zone Field Unit 11\",\"emergencyContactName\":\"Manoj Tiwari\",\"emergencyContactPhone\":\"+91 90000 10003\",\"bio\":\"Aditya Chatterjee works in Field Operations (North Zone).\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
+    "{\"id\":\"demo-user-11\",\"username\":\"Aditya Chatterjee\",\"passwordHash\":\"si26-demo-user-salt-11:226a027b74d898cbc2b75c02ec89789f65179c9e196a05e2254e473ab03ec4a1\",\"role\":\"employee\",\"fullName\":\"Aditya Chatterjee\",\"email\":\"aditya.chatterjee@si26.local\",\"phone\":\"+91 90000 20011\",\"employeeId\":\"EM - 11\",\"department\":\"Field Operations\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"North Zone\",\"dateOfJoining\":\"2025-11-01\",\"dateOfBirth\":\"\",\"gender\":\"Male\",\"bloodGroup\":\"AB+\",\"address\":\"North Zone Field Unit 11\",\"emergencyContactName\":\"Manoj Tiwari\",\"emergencyContactPhone\":\"+91 90000 10003\",\"bio\":\"Aditya Chatterjee works in Field Operations (North Zone).\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
   ],
   [
     "Sneha Deshmukh",
-    "SI26-EM-212",
+    "EM - 12",
     "employee",
     "Sneha Deshmukh",
     "sneha.deshmukh@si26.local",
@@ -270,11 +296,11 @@
     "Employee",
     "",
     "4.9",
-    "{\"id\":\"demo-user-12\",\"username\":\"Sneha Deshmukh\",\"passwordHash\":\"si26-demo-user-salt-12:c2a965daa42bc362987c7dcf6fc810334110e5243106d331977536f23a920db3\",\"role\":\"employee\",\"fullName\":\"Sneha Deshmukh\",\"email\":\"sneha.deshmukh@si26.local\",\"phone\":\"+91 90000 20012\",\"employeeId\":\"SI26-EM-212\",\"department\":\"Documentation\",\"designation\":\"Employee\",\"institution\":\"SI - 26\",\"location\":\"Central Office\",\"dateOfJoining\":\"2025-12-01\",\"dateOfBirth\":\"\",\"gender\":\"Female\",\"bloodGroup\":\"O-\",\"address\":\"Central Office Field Unit 12\",\"emergencyContactName\":\"Neha Saxena\",\"emergencyContactPhone\":\"+91 90000 10004\",\"bio\":\"Sneha Deshmukh works in Documentation (Central Office).\",\"avatarUrl\":\"\",\"rating\":4.9,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
+    "{\"id\":\"demo-user-12\",\"username\":\"Sneha Deshmukh\",\"passwordHash\":\"si26-demo-user-salt-12:c2a965daa42bc362987c7dcf6fc810334110e5243106d331977536f23a920db3\",\"role\":\"employee\",\"fullName\":\"Sneha Deshmukh\",\"email\":\"sneha.deshmukh@si26.local\",\"phone\":\"+91 90000 20012\",\"employeeId\":\"EM - 12\",\"department\":\"Documentation\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"Central Office\",\"dateOfJoining\":\"2025-12-01\",\"dateOfBirth\":\"\",\"gender\":\"Female\",\"bloodGroup\":\"O-\",\"address\":\"Central Office Field Unit 12\",\"emergencyContactName\":\"Neha Saxena\",\"emergencyContactPhone\":\"+91 90000 10004\",\"bio\":\"Sneha Deshmukh works in Documentation (Central Office).\",\"avatarUrl\":\"\",\"rating\":4.9,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
   ],
   [
     "Karthik Rao",
-    "SI26-EM-213",
+    "EM - 13",
     "employee",
     "Karthik Rao",
     "karthik.rao@si26.local",
@@ -283,11 +309,11 @@
     "Employee",
     "",
     "4.4",
-    "{\"id\":\"demo-user-13\",\"username\":\"Karthik Rao\",\"passwordHash\":\"si26-demo-user-salt-13:202ddb745f589ae4fca737f1e0eb7c7baaf36a903a6cc7043de5da9d868313e2\",\"role\":\"employee\",\"fullName\":\"Karthik Rao\",\"email\":\"karthik.rao@si26.local\",\"phone\":\"+91 90000 20013\",\"employeeId\":\"SI26-EM-213\",\"department\":\"Surveys\",\"designation\":\"Employee\",\"institution\":\"SI - 26\",\"location\":\"South Zone\",\"dateOfJoining\":\"2025-01-01\",\"dateOfBirth\":\"\",\"gender\":\"Male\",\"bloodGroup\":\"A-\",\"address\":\"South Zone Field Unit 13\",\"emergencyContactName\":\"Rajesh Malhotra\",\"emergencyContactPhone\":\"+91 90000 10001\",\"bio\":\"Karthik Rao works in Surveys (South Zone).\",\"avatarUrl\":\"\",\"rating\":4.4,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
+    "{\"id\":\"demo-user-13\",\"username\":\"Karthik Rao\",\"passwordHash\":\"si26-demo-user-salt-13:202ddb745f589ae4fca737f1e0eb7c7baaf36a903a6cc7043de5da9d868313e2\",\"role\":\"employee\",\"fullName\":\"Karthik Rao\",\"email\":\"karthik.rao@si26.local\",\"phone\":\"+91 90000 20013\",\"employeeId\":\"EM - 13\",\"department\":\"Surveys\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"South Zone\",\"dateOfJoining\":\"2025-01-01\",\"dateOfBirth\":\"\",\"gender\":\"Male\",\"bloodGroup\":\"A-\",\"address\":\"South Zone Field Unit 13\",\"emergencyContactName\":\"Rajesh Malhotra\",\"emergencyContactPhone\":\"+91 90000 10001\",\"bio\":\"Karthik Rao works in Surveys (South Zone).\",\"avatarUrl\":\"\",\"rating\":4.4,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
   ],
   [
     "Ishita Banerjee",
-    "SI26-EM-214",
+    "EM - 14",
     "employee",
     "Ishita Banerjee",
     "ishita.banerjee@si26.local",
@@ -296,11 +322,11 @@
     "Employee",
     "",
     "4.6",
-    "{\"id\":\"demo-user-14\",\"username\":\"Ishita Banerjee\",\"passwordHash\":\"si26-demo-user-salt-14:70ff24cf64c2675e551283b5fb6926de527d2009a0b74d99033998e1ea75aa1a\",\"role\":\"employee\",\"fullName\":\"Ishita Banerjee\",\"email\":\"ishita.banerjee@si26.local\",\"phone\":\"+91 90000 20014\",\"employeeId\":\"SI26-EM-214\",\"department\":\"Institution Relations\",\"designation\":\"Employee\",\"institution\":\"SI - 26\",\"location\":\"East Zone\",\"dateOfJoining\":\"2025-02-01\",\"dateOfBirth\":\"\",\"gender\":\"Female\",\"bloodGroup\":\"B-\",\"address\":\"East Zone Field Unit 14\",\"emergencyContactName\":\"Sunita Kapoor\",\"emergencyContactPhone\":\"+91 90000 10002\",\"bio\":\"Ishita Banerjee works in Institution Relations (East Zone).\",\"avatarUrl\":\"\",\"rating\":4.6,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
+    "{\"id\":\"demo-user-14\",\"username\":\"Ishita Banerjee\",\"passwordHash\":\"si26-demo-user-salt-14:70ff24cf64c2675e551283b5fb6926de527d2009a0b74d99033998e1ea75aa1a\",\"role\":\"employee\",\"fullName\":\"Ishita Banerjee\",\"email\":\"ishita.banerjee@si26.local\",\"phone\":\"+91 90000 20014\",\"employeeId\":\"EM - 14\",\"department\":\"Institution Relations\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"East Zone\",\"dateOfJoining\":\"2025-02-01\",\"dateOfBirth\":\"\",\"gender\":\"Female\",\"bloodGroup\":\"B-\",\"address\":\"East Zone Field Unit 14\",\"emergencyContactName\":\"Sunita Kapoor\",\"emergencyContactPhone\":\"+91 90000 10002\",\"bio\":\"Ishita Banerjee works in Institution Relations (East Zone).\",\"avatarUrl\":\"\",\"rating\":4.6,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
   ],
   [
     "Nikhil Gupta",
-    "SI26-EM-215",
+    "EM - 15",
     "employee",
     "Nikhil Gupta",
     "nikhil.gupta@si26.local",
@@ -309,6 +335,84 @@
     "Employee",
     "",
     "4.5",
-    "{\"id\":\"demo-user-15\",\"username\":\"Nikhil Gupta\",\"passwordHash\":\"si26-demo-user-salt-15:06a5c65dfb406c4e5ccd4b5783a0d4d90ac76fc08994123fef60313c0152b438\",\"role\":\"employee\",\"fullName\":\"Nikhil Gupta\",\"email\":\"nikhil.gupta@si26.local\",\"phone\":\"+91 90000 20015\",\"employeeId\":\"SI26-EM-215\",\"department\":\"Quality Review\",\"designation\":\"Employee\",\"institution\":\"SI - 26\",\"location\":\"West Zone\",\"dateOfJoining\":\"2025-03-01\",\"dateOfBirth\":\"\",\"gender\":\"Male\",\"bloodGroup\":\"AB-\",\"address\":\"West Zone Field Unit 15\",\"emergencyContactName\":\"Manoj Tiwari\",\"emergencyContactPhone\":\"+91 90000 10003\",\"bio\":\"Nikhil Gupta works in Quality Review (West Zone).\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
+    "{\"id\":\"demo-user-15\",\"username\":\"Nikhil Gupta\",\"passwordHash\":\"si26-demo-user-salt-15:06a5c65dfb406c4e5ccd4b5783a0d4d90ac76fc08994123fef60313c0152b438\",\"role\":\"employee\",\"fullName\":\"Nikhil Gupta\",\"email\":\"nikhil.gupta@si26.local\",\"phone\":\"+91 90000 20015\",\"employeeId\":\"EM - 15\",\"department\":\"Quality Review\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"West Zone\",\"dateOfJoining\":\"2025-03-01\",\"dateOfBirth\":\"\",\"gender\":\"Male\",\"bloodGroup\":\"AB-\",\"address\":\"West Zone Field Unit 15\",\"emergencyContactName\":\"Manoj Tiwari\",\"emergencyContactPhone\":\"+91 90000 10003\",\"bio\":\"Nikhil Gupta works in Quality Review (West Zone).\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:45:07.195Z\",\"updatedAt\":\"2026-12-20T15:45:07.195Z\"}"
+  ],
+  [
+    "Arjun Das",
+    "EM - 18",
+    "employee",
+    "arjun.das",
+    "",
+    "",
+    "Operations",
+    "Employee",
+    "",
+    "4.5",
+    "{\"id\":\"emp-1798122715921\",\"username\":\"arjun.das\",\"passwordHash\":\"cce5cdd9e5c106e69bbbcb79ff54f132:3bfb02a0ff82b1ed644157f156b8578e1b6cba8bc0e2235798a737ed48a23269\",\"role\":\"employee\",\"fullName\":\"Arjun Das\",\"email\":\"\",\"phone\":\"\",\"employeeId\":\"EM - 18\",\"department\":\"Operations\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"\",\"dateOfJoining\":\"2026-12-24\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"\",\"address\":\"\",\"emergencyContactName\":\"\",\"emergencyContactPhone\":\"\",\"bio\":\"\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-24T14:31:55.920Z\",\"updatedAt\":\"2026-12-24T14:31:55.920Z\"}"
+  ],
+  [
+    "Neha Choudhary",
+    "EM - 19",
+    "employee",
+    "neha.choudhary",
+    "",
+    "",
+    "Operations",
+    "Employee",
+    "",
+    "4.5",
+    "{\"id\":\"emp-1798123290849\",\"username\":\"neha.choudhary\",\"passwordHash\":\"39e57a6003d03e7e718f4f24f375a88f:7edbd037f468d36e70325d6ff6c8ac4728656fa817c0eee38a5c8653659467c9\",\"role\":\"employee\",\"fullName\":\"Neha Choudhary\",\"email\":\"\",\"phone\":\"\",\"employeeId\":\"EM - 19\",\"department\":\"Operations\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"\",\"dateOfJoining\":\"2026-12-24\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"\",\"address\":\"\",\"emergencyContactName\":\"\",\"emergencyContactPhone\":\"\",\"bio\":\"\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-24T14:41:30.848Z\",\"updatedAt\":\"2026-12-24T14:41:30.848Z\"}"
+  ],
+  [
+    "Sneha Kulkarni",
+    "EM - 20",
+    "employee",
+    "sneha.kulkarni",
+    "",
+    "",
+    "Operations",
+    "Employee",
+    "",
+    "4.5",
+    "{\"id\":\"emp-1798191467177\",\"username\":\"sneha.kulkarni\",\"passwordHash\":\"d9205c46d47cab7fe3ba0212e1d4fe23:7043e0df9cb23c16ad58cb0702a7a838ba7ee51cb8cccc6d28fd394c2bb6519b\",\"role\":\"employee\",\"fullName\":\"Sneha Kulkarni\",\"email\":\"\",\"phone\":\"\",\"employeeId\":\"EM - 20\",\"department\":\"Operations\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"\",\"dateOfJoining\":\"2026-12-25\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"\",\"address\":\"\",\"emergencyContactName\":\"\",\"emergencyContactPhone\":\"\",\"bio\":\"\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-25T09:37:47.176Z\",\"updatedAt\":\"2026-12-25T09:37:47.176Z\"}"
+  ],
+  [
+    "Priya Nair",
+    "EM - 21",
+    "employee",
+    "priya.nair",
+    "",
+    "",
+    "Operations",
+    "Employee",
+    "",
+    "4.5",
+    "{\"id\":\"emp-1798199303434\",\"username\":\"priya.nair\",\"passwordHash\":\"0cc4d041fbbbfe0adf9bbb621f0e7d46:8019e5cf5504579ae8422d3e92182464c009dfabd02e83c14a815437c004094e\",\"role\":\"employee\",\"fullName\":\"Priya Nair\",\"email\":\"\",\"phone\":\"\",\"employeeId\":\"EM - 21\",\"department\":\"Operations\",\"designation\":\"Employee\",\"institution\":\"Survey 2026\",\"location\":\"\",\"dateOfJoining\":\"2026-12-25\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"\",\"address\":\"\",\"emergencyContactName\":\"\",\"emergencyContactPhone\":\"\",\"bio\":\"\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-25T11:48:23.433Z\",\"updatedAt\":\"2026-12-25T11:48:23.433Z\"}"
+  ],
+  [
+    "Tanvi Deshpande",
+    "EM - 22",
+    "employee",
+    "Tanvi Deshpande",
+    "tanvi.deshpande@si26.org",
+    "+91 98201 44102",
+    "Field Documentation",
+    "Documentation Analyst",
+    "",
+    "4.5",
+    "{\"id\":\"emp-1797780813087\",\"username\":\"Tanvi Deshpande\",\"passwordHash\":\"e02e5a9222f55842ada1fbf393ee96ea:421f9dcce6ef00a426a14ace98fd057856494bf84a3939ab8f0e399f2a309f29\",\"role\":\"employee\",\"fullName\":\"Tanvi Deshpande\",\"email\":\"tanvi.deshpande@si26.org\",\"phone\":\"+91 98201 44102\",\"employeeId\":\"EM - 22\",\"department\":\"Field Documentation\",\"designation\":\"Documentation Analyst\",\"institution\":\"Survey 2026\",\"location\":\"Pune, Maharashtra\",\"dateOfJoining\":\"2026-12-20\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"B+\",\"address\":\"\",\"emergencyContactName\":\"Administrator\",\"emergencyContactPhone\":\"+91 90000 00001\",\"bio\":\"Focuses on structured institutional records and evidence indexing across regional campuses.\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:33:33.087Z\",\"updatedAt\":\"2026-12-20T15:33:33.087Z\"}"
+  ],
+  [
+    "Pranav Kulkarni",
+    "EM - 23",
+    "employee",
+    "Pranav Kulkarni",
+    "pranav.kulkarni@si26.org",
+    "+91 98112 77823",
+    "Camera Operations",
+    "Visual Survey Officer",
+    "",
+    "4.5",
+    "{\"id\":\"emp-1797780824186\",\"username\":\"Pranav Kulkarni\",\"passwordHash\":\"cf0efed62218b142de28510d88ecd0c8:ea7bfda551b172e3f922b5f7044cacf31b3c75ae1d4121078da704bc43a15584\",\"role\":\"employee\",\"fullName\":\"Pranav Kulkarni\",\"email\":\"pranav.kulkarni@si26.org\",\"phone\":\"+91 98112 77823\",\"employeeId\":\"EM - 23\",\"department\":\"Camera Operations\",\"designation\":\"Visual Survey Officer\",\"institution\":\"Survey 2026\",\"location\":\"Nashik, Maharashtra\",\"dateOfJoining\":\"2026-12-20\",\"dateOfBirth\":\"\",\"gender\":\"\",\"bloodGroup\":\"O+\",\"address\":\"\",\"emergencyContactName\":\"Administrator\",\"emergencyContactPhone\":\"+91 90000 00001\",\"bio\":\"Specializes in standardized campus photography and lighting verification logs.\",\"avatarUrl\":\"\",\"rating\":4.5,\"resetStatus\":\"none\",\"resetRequestedAt\":\"\",\"resetReason\":\"\",\"resetApprovedAt\":\"\",\"createdAt\":\"2026-12-20T15:33:44.186Z\",\"updatedAt\":\"2026-12-20T15:33:44.186Z\"}"
   ]
 ]
